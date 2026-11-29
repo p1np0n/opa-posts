@@ -1,0 +1,125 @@
+{
+ "posts": [
+  {
+   "slot": "2026-12-13_0900",
+   "kind": "atemporal",
+   "pillar": "TIPS",
+   "tag": "VERANO",
+   "motif": "sunburst",
+   "hue": 65,
+   "big": "SOL",
+   "title": "Tus cartas y el sol del verano",
+   "sub": "Cómo evitar que se decoloren",
+   "caption": "☀️ Tips para cuidar tus cartas del sol este verano:\n\n1️⃣ Nunca dejes cartas ni carpetas junto a una ventana: la luz directa decolora tintas y foils\n2️⃣ Si exhibes cartas, usa holders con filtro UV y ponlos lejos del sol\n3️⃣ No dejes tu mochila con cartas dentro del auto: puede superar los 50 °C\n4️⃣ En la playa o la piscina, mazo en deck box y deck box dentro de una bolsa cerrada\n5️⃣ Si tus manos tienen bloqueador o sudor, sécalas antes de tocar tus cartas\n\nUn poco de cuidado y tus cartas lucen igual que el día que las abriste.\n\n¿Dónde guardas tus cartas en verano? 👇",
+   "tags": "#Tips #Verano #CuidadoDeCartas #TCG #Coleccionismo #OverPowerArmor #Chile"
+  },
+  {
+   "slot": "2026-12-13_2130",
+   "kind": "atemporal",
+   "pillar": "¿SABÍAS QUE?",
+   "tag": "PROMO",
+   "motif": "moonrings",
+   "hue": 315,
+   "big": "PROMO",
+   "title": "¿Qué es una carta promo?",
+   "sub": "Cartas que no vienen en sobres normales",
+   "caption": "🎟️ ¿Sabías que una carta \"promo\" (promocional) es una carta que no sale en los sobres normales de un set?\n\nSe consiguen de otras formas:\n• En productos especiales, como cajas de colección o latas\n• Por participar en torneos, prereleases o eventos\n• En revistas, videojuegos o campañas\n\n📌 Muchas promos tienen un sello, un número o un símbolo distinto que las identifica. Algunas son muy comunes y otras, de eventos grandes, son muy buscadas.\n\n¿Cuál es la promo más especial que tienes? 👇",
+   "tags": "#SabiasQue #Promo #CartasPromo #TCG #Coleccionismo #OverPowerArmor #Chile"
+  },
+  {
+   "slot": "2026-12-13_1400",
+   "kind": "noticia",
+   "pillar": "NOTICIA",
+   "tag": "STAR WARS: UNLIMITED",
+   "motif": "stars",
+   "hue": 200,
+   "big": "IC27",
+   "title": "Star Wars: Unlimited estrena Icons",
+   "sub": "Un set pensado para empezar a jugar",
+   "caption": "🌌 Star Wars: Unlimited ya tiene disponible Icons 2027 Edition (IC27), lanzado el 20 de noviembre de 2026 en inglés. Fantasy Flight Games lo plantea como una edición anual.\n\n📦 Lo que se informó:\n• Icons Starter Box: dos playmats con recordatorios de reglas y mazos de 30 cartas para la primera partida\n• Después de cada una de las 3 partidas de introducción se abre un sobre extra para mejorar el mazo, y al final hay un sobre para armar mazo\n• También salió una Gift Box con 8 sobres de distintos sets y 3 cartas promo\n\n📅 Lo que viene: Legacy of Skywalker, anunciado para 2027, aún sin fecha.\n\n⚠️ La llegada a Chile depende de la importación y del stock: confírmalo en tu tienda.\n\n🛡️ Star Wars: Unlimited usa cartas de 63 × 88 mm.\n\n¿Ya juegas Star Wars: Unlimited? 👇",
+   "tags": "#StarWarsUnlimited #StarWars #TCG #FantasyFlightGames #OverPowerArmor #Chile"
+  }
+ ],
+ "reels": [
+  {
+   "slot": "2026-12-13_1800",
+   "caption": "🎬 5 lanzamientos TCG que vienen, de diciembre a febrero:\n\n1️⃣ Dragon Ball FB-12 – 18 de diciembre\n2️⃣ One Piece ST-37 y ST-38 – 18 de diciembre\n3️⃣ Riftbound Legacy – 29 de enero\n4️⃣ One Piece EB-06 – 29 de enero\n5️⃣ Magic: Nauctis – 5 de febrero\n\nLas fechas pueden cambiar y varían según la tienda: confírmalas con la tuya.\n\n¿Cuál esperas más? Comenta el número 👇\n\n🛡️ Protectores, deck box y carpetas en OverPowerArmor.cl\n\n#DragonBallSuperCardGame #OnePieceCardGame #Riftbound #MagicTheGathering #TCG #CartasColeccionables #Lanzamientos #OverPowerArmor #Chile",
+   "music": {
+    "bpm": 124,
+    "prog": "a",
+    "seed": 139
+   },
+   "spec": {
+    "intro": [
+     "5",
+     "LANZAMIENTOS",
+     "TCG QUE VIENEN",
+     "De diciembre a febrero"
+    ],
+    "outro": [
+     "¿CUÁL",
+     "ESPERAS MÁS?",
+     "Comenta el número",
+     "OverPowerArmor.cl"
+    ],
+    "scenes": [
+     {
+      "game": "DRAGON BALL",
+      "title": "FB-12 REACH THE GOD",
+      "d": "18",
+      "m": "DIC",
+      "sub": "Fusion World, versión en inglés",
+      "sub2": "Eventos del 18 al 25 de diciembre",
+      "hue": 30,
+      "short": "Dragon Ball FB-12",
+      "right": "18 DIC"
+     },
+     {
+      "game": "ONE PIECE",
+      "title": "ST-37 Y ST-38",
+      "d": "18",
+      "m": "DIC",
+      "sub": "Mazos de Alabasta y Baroque Works",
+      "sub2": "Versión en inglés",
+      "hue": 215,
+      "short": "One Piece ST-37 y ST-38",
+      "right": "18 DIC"
+     },
+     {
+      "game": "RIFTBOUND",
+      "title": "LEGACY",
+      "d": "29",
+      "m": "ENE",
+      "sub": "Sexto set del TCG de LoL",
+      "sub2": "Pre-Rift del 22 al 28 de enero",
+      "hue": 42,
+      "short": "Riftbound Legacy",
+      "right": "29 ENE"
+     },
+     {
+      "game": "ONE PIECE",
+      "title": "EB-06 EAST BLUE",
+      "d": "29",
+      "m": "ENE",
+      "sub": "Extra booster en inglés",
+      "sub2": "Antes: ST-37 y ST-38 en diciembre",
+      "hue": 190,
+      "short": "One Piece EB-06",
+      "right": "29 ENE"
+     },
+     {
+      "game": "MAGIC",
+      "title": "NAUCTIS",
+      "d": "5",
+      "m": "FEB",
+      "sub": "The Sunken Realm",
+      "sub2": "Comienza una nueva historia",
+      "hue": 175,
+      "short": "Magic: Nauctis",
+      "right": "5 FEB"
+     }
+    ]
+   }
+  }
+ ]
+}
