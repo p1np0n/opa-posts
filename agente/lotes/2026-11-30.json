@@ -1,0 +1,125 @@
+{
+ "posts": [
+  {
+   "slot": "2026-12-14_0900",
+   "kind": "atemporal",
+   "pillar": "ACCESORIOS 101",
+   "tag": "DECK BOX",
+   "motif": "stack",
+   "hue": 95,
+   "big": "BOX",
+   "title": "Cómo elegir tu deck box",
+   "sub": "La capacidad se mide con fundas puestas",
+   "caption": "📦 Accesorios 101: cómo elegir un deck box.\n\n1️⃣ Capacidad: se indica en cartas CON funda. Un mazo de 60 cartas con fundas normales entra en uno de 80; con doble funda, mejor uno de 100\n2️⃣ Cierre: magnético o a presión, que no se abra solo dentro de la mochila\n3️⃣ Espacio extra: algunos traen compartimento para dados, fichas o el sideboard\n4️⃣ Material: los rígidos protegen mejor de golpes que los de cartón\n5️⃣ Tamaño: revisa que quepan las cartas de tu juego (estándar 63 × 88 mm o japonesas 59 × 86 mm)\n\nUn buen deck box dura años y protege tu mazo en cada torneo.\n\n🛒 Fundas, deck box, carpetas y más en OverPowerArmor.cl\n\n¿Cuántos deck box tienes? 👇",
+   "tags": "#Accesorios101 #DeckBox #TCG #Coleccionismo #OverPowerArmor #Chile"
+  },
+  {
+   "slot": "2026-12-14_2130",
+   "kind": "atemporal",
+   "pillar": "¿SABÍAS QUE?",
+   "tag": "PRERELEASE",
+   "motif": "petals",
+   "hue": 160,
+   "big": "PRE",
+   "title": "¿Qué es un prerelease?",
+   "sub": "Jugar un set antes de que salga",
+   "caption": "🎉 ¿Sabías que un \"prerelease\" (prelanzamiento) es un evento que se hace en las tiendas unos días antes de que un set salga a la venta?\n\n📌 Cómo funciona normalmente:\n• Cada jugador recibe un kit con sobres del set nuevo y a veces una carta promo\n• Arma un mazo en el momento solo con lo que abrió\n• Juega varias rondas en un ambiente relajado\n\nEs una forma muy entretenida de conocer las cartas nuevas antes que nadie y de conocer a otros jugadores.\n\n💡 Lleva fundas, un deck box y algo para anotar.\n\n¿Has ido a un prerelease? 👇",
+   "tags": "#SabiasQue #Prerelease #Torneos #TCG #Comunidad #OverPowerArmor #Chile"
+  },
+  {
+   "slot": "2026-12-14_1400",
+   "kind": "noticia",
+   "pillar": "NOTICIA",
+   "tag": "POKÉMON TCG",
+   "motif": "rays",
+   "hue": 30,
+   "big": "6/2",
+   "title": "Flowing Fists: llegan los Mega Z",
+   "sub": "Pokémon TCG: 6 de febrero de 2027",
+   "caption": "🥋 The Pokémon Company anunció Mega Evolution—Flowing Fists, la nueva expansión de Pokémon TCG en inglés, con salida el 6 de febrero de 2027.\n\n📌 Lo que se informó:\n• Es el debut de los Pokémon Mega Evolución Z en el juego de cartas, vistos antes en el videojuego Pokémon Legends: Z-A\n• Destacan Mega Lucario Z ex, Mega Garchomp Z ex, Mega Absol Z ex y Mega Glimmora ex\n• Medios especializados hablan de más de 110 cartas, con 15 ilustraciones especiales\n• Habrá Elite Trainer Box, Build & Battle Box, blísteres de 3 sobres y displays\n• Es la versión en inglés del set japonés Aura Seeker\n\n⚠️ Fechas de EE. UU./inglés. Pueden cambiar y la llegada a Chile depende de la importación y del stock: confírmalo en tu tienda.\n\n🛡️ Fundas de 63 × 88 mm y toploader para tus Mega Z.\n\n¿Cuál Mega Z quieres sacar? 👇",
+   "tags": "#PokemonTCG #FlowingFists #MegaEvolution #Pokemon #TCG #OverPowerArmor #Chile"
+  }
+ ],
+ "reels": [
+  {
+   "slot": "2026-12-14_1800",
+   "caption": "🎬 5 datos TCG para tu mesa:\n\n1️⃣ Un deck box de 80 cartas alcanza para un mazo de 60 con fundas\n2️⃣ Las cartas promo no vienen en los sobres normales del set\n3️⃣ En un prerelease juegas un set días antes de que salga a la venta\n4️⃣ Dentro de un auto al sol se pueden superar los 50 °C: no dejes ahí tus cartas\n5️⃣ En Pokémon, One Piece y Magic se permiten hasta 4 copias de una carta (con excepciones)\n\n¿Cuál no sabías? Comenta el número 👇\n\n🛡️ Protectores, deck box y carpetas en OverPowerArmor.cl\n\n#TCG #CartasColeccionables #Accesorios #DeckBox #Verano #Coleccionismo #OverPowerArmor #Chile",
+   "music": {
+    "bpm": 120,
+    "prog": "c",
+    "seed": 151
+   },
+   "spec": {
+    "intro": [
+     "5",
+     "DATOS TCG",
+     "PARA TU MESA",
+     "¿Cuántos conocías?"
+    ],
+    "outro": [
+     "5 DATOS",
+     "TCG",
+     "¿CUÁL NO SABÍAS?",
+     "Comenta el número"
+    ],
+    "scenes": [
+     {
+      "game": "DECK BOX",
+      "d": "80",
+      "m": "CARTAS",
+      "title": "CON FUNDAS",
+      "sub": "Alcanza para un mazo de 60",
+      "sub2": "Con doble funda, mejor uno de 100",
+      "hue": 95,
+      "short": "Deck box de 80",
+      "right": "80"
+     },
+     {
+      "game": "PROMOS",
+      "d": "0",
+      "m": "SOBRES",
+      "title": "NORMALES",
+      "sub": "Las promos no vienen en sobres comunes",
+      "sub2": "Salen en eventos y productos especiales",
+      "hue": 315,
+      "short": "Cartas promo",
+      "right": "promo"
+     },
+     {
+      "game": "PRERELEASE",
+      "d": "1",
+      "m": "SEMANA",
+      "title": "ANTES",
+      "sub": "Se juega el set antes de su venta",
+      "sub2": "Mazo armado con lo que abres",
+      "hue": 160,
+      "short": "Prerelease",
+      "right": "antes"
+     },
+     {
+      "game": "VERANO",
+      "d": "50",
+      "m": "°C",
+      "title": "DENTRO DE UN AUTO",
+      "sub": "Nunca dejes tus cartas ahí",
+      "sub2": "El calor arquea y decolora",
+      "hue": 65,
+      "short": "Auto al sol",
+      "right": "50 °C"
+     },
+     {
+      "game": "MAZO",
+      "d": "4",
+      "m": "COPIAS",
+      "title": "MÁXIMO",
+      "sub": "En Pokémon, One Piece y Magic",
+      "sub2": "Salvo excepciones de cada juego",
+      "hue": 235,
+      "short": "Copias por carta",
+      "right": "4"
+     }
+    ]
+   }
+  }
+ ]
+}
