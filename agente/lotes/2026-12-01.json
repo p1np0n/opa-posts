@@ -1,0 +1,125 @@
+{
+ "posts": [
+  {
+   "slot": "2026-12-15_0900",
+   "kind": "atemporal",
+   "pillar": "TIPS",
+   "tag": "TORNEO LOCAL",
+   "motif": "checklist",
+   "hue": 340,
+   "big": "1ER",
+   "title": "Tu primer torneo local",
+   "sub": "Lo que tienes que llevar y saber",
+   "caption": "🏁 Tips para tu primer torneo local de cartas:\n\n1️⃣ Revisa que tu mazo cumpla las reglas del formato y que no tenga cartas prohibidas\n2️⃣ Lleva tu lista de mazo escrita si la tienda la pide\n3️⃣ Mazo con fundas iguales y en buen estado, en un deck box\n4️⃣ Dados, contadores, lápiz y papel para anotar\n5️⃣ Llega con tiempo para inscribirte\n6️⃣ Pregunta sin miedo: todos tuvieron un primer torneo\n\nLo más importante es pasarlo bien y aprender de cada partida.\n\n¿Te acuerdas de tu primer torneo? 👇",
+   "tags": "#Tips #Torneos #TorneoLocal #TCG #Comunidad #OverPowerArmor #Chile"
+  },
+  {
+   "slot": "2026-12-15_2130",
+   "kind": "atemporal",
+   "pillar": "¿SABÍAS QUE?",
+   "tag": "SECRET RARE",
+   "motif": "glare",
+   "hue": 280,
+   "big": "SR",
+   "title": "¿Qué es una secret rare?",
+   "sub": "Cartas que pasan el número del set",
+   "caption": "🤫 ¿Sabías que una \"secret rare\" (rara secreta) es una carta cuyo número de colección supera el total del set?\n\nPor ejemplo, en un set numerado \"/80\", una carta marcada \"85/80\" es secreta: no aparece en la lista principal.\n\n📌 Datos:\n• Suelen tener acabados especiales, como dorado, arcoíris o arte completo\n• Salen con muy poca frecuencia en los sobres\n• Son de las cartas más buscadas por coleccionistas\n\n💡 Si te sale una, a la funda y al toploader de inmediato.\n\n¿Cuál es la carta más rara que has abierto? 👇",
+   "tags": "#SabiasQue #SecretRare #TCG #Coleccionismo #CartasColeccionables #OverPowerArmor #Chile"
+  },
+  {
+   "slot": "2026-12-15_1400",
+   "kind": "noticia",
+   "pillar": "NOTICIA",
+   "tag": "PALWORLD CARD GAME",
+   "motif": "moon",
+   "hue": 140,
+   "big": "PAL",
+   "title": "Palworld Card Game suma productos",
+   "sub": "Mazos TD03 y TD04: 18 de diciembre",
+   "caption": "🐾 Palworld Card Game, el juego de cartas de Bushiroad basado en el videojuego Palworld, suma nuevos productos en inglés:\n\n📅 Calendario informado:\n• Mazos de prueba TD03 y TD04 (Eternal Ascent): 18 de diciembre de 2026\n• Booster Pack BP03 Eternal Ascent: 30 de enero de 2027\n\nLos mazos de prueba (trial decks) están pensados para empezar a jugar con un mazo armado.\n\n⚠️ Fechas según calendarios de preventa; pueden cambiar. La llegada a Chile depende de la importación.\n\n🛡️ Fundas de 63 × 88 mm para proteger tu mazo.\n\n¿Juegas o jugaste Palworld? 👇",
+   "tags": "#PalworldCardGame #Palworld #Bushiroad #TCG #OverPowerArmor #Chile"
+  }
+ ],
+ "reels": [
+  {
+   "slot": "2026-12-15_1800",
+   "caption": "🎬 5 lanzamientos TCG que vienen, de diciembre a febrero:\n\n1️⃣ Dragon Ball FB-12 – 18 de diciembre\n2️⃣ One Piece ST-37 y ST-38 – 18 de diciembre\n3️⃣ Riftbound Legacy – 29 de enero\n4️⃣ One Piece EB-06 – 29 de enero\n5️⃣ Pokémon Flowing Fists – 6 de febrero\n\nLas fechas pueden cambiar y varían según la tienda: confírmalas con la tuya.\n\n¿Cuál esperas más? Comenta el número 👇\n\n🛡️ Protectores, deck box y carpetas en OverPowerArmor.cl\n\n#DragonBallSuperCardGame #OnePieceCardGame #Riftbound #PokemonTCG #TCG #CartasColeccionables #Lanzamientos #OverPowerArmor #Chile",
+   "music": {
+    "bpm": 118,
+    "prog": "b",
+    "seed": 163
+   },
+   "spec": {
+    "intro": [
+     "5",
+     "LANZAMIENTOS",
+     "TCG QUE VIENEN",
+     "De diciembre a febrero"
+    ],
+    "outro": [
+     "¿CUÁL",
+     "ESPERAS MÁS?",
+     "Comenta el número",
+     "OverPowerArmor.cl"
+    ],
+    "scenes": [
+     {
+      "game": "DRAGON BALL",
+      "title": "FB-12 REACH THE GOD",
+      "d": "18",
+      "m": "DIC",
+      "sub": "Fusion World, versión en inglés",
+      "sub2": "Eventos del 18 al 25 de diciembre",
+      "hue": 30,
+      "short": "Dragon Ball FB-12",
+      "right": "18 DIC"
+     },
+     {
+      "game": "ONE PIECE",
+      "title": "ST-37 Y ST-38",
+      "d": "18",
+      "m": "DIC",
+      "sub": "Mazos de Alabasta y Baroque Works",
+      "sub2": "Versión en inglés",
+      "hue": 215,
+      "short": "One Piece ST-37 y ST-38",
+      "right": "18 DIC"
+     },
+     {
+      "game": "RIFTBOUND",
+      "title": "LEGACY",
+      "d": "29",
+      "m": "ENE",
+      "sub": "Sexto set del TCG de LoL",
+      "sub2": "Pre-Rift del 22 al 28 de enero",
+      "hue": 42,
+      "short": "Riftbound Legacy",
+      "right": "29 ENE"
+     },
+     {
+      "game": "ONE PIECE",
+      "title": "EB-06 EAST BLUE",
+      "d": "29",
+      "m": "ENE",
+      "sub": "Extra booster en inglés",
+      "sub2": "Antes: ST-37 y ST-38 en diciembre",
+      "hue": 190,
+      "short": "One Piece EB-06",
+      "right": "29 ENE"
+     },
+     {
+      "game": "POKÉMON",
+      "title": "FLOWING FISTS",
+      "d": "6",
+      "m": "FEB",
+      "sub": "Debutan los Mega Evolución Z",
+      "sub2": "Mega Lucario Z ex y más",
+      "hue": 30,
+      "short": "Pokémon Flowing Fists",
+      "right": "6 FEB"
+     }
+    ]
+   }
+  }
+ ]
+}
