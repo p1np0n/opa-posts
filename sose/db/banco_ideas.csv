@@ -161,7 +161,7 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 152,Sábanas de algodón livianas para las noches de verano,Sueño y descanso,,,,usado (2026-12-07)
 153,Remojar los pies en agua fresca al final de un día caluroso,Hidroterapia,,,,usado (2026-11-29)
 154,Agua fresca con hojas de menta y rodajas de pepino en el refrigerador,Plantas y té,,,,descartado (parecido a jarra de agua con limón o pepino)
-155,Regar las plantas al atardecer y sentir el olor a tierra húmeda,Aromas,,,,"por investigar (formato simple, sin dato científico)"
+155,Regar las plantas al atardecer y sentir el olor a tierra húmeda,Aromas,,,,usado (2026-12-08)
 156,Hacer una pausa de cinco minutos entre tantas compras de fin de año,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
 157,"Envolver regalos con calma, con música suave de fondo",Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
 158,Una lista corta de pendientes de diciembre para no cargarlo todo en la cabeza,Mente en calma,,,,usado (2026-12-07)
@@ -171,5 +171,11 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 162,Dejar una jarra de agua con hojas de menta en el refrigerador,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
 163,"Bajar el ritmo después de la once en las noches de calor, con luces suaves",Sueño y descanso,,,,"por investigar (formato simple, sin dato científico)"
 164,Un ventilador y la ventana abierta un rato antes de acostarte para refrescar la pieza,Sueño y descanso,,,,"por investigar (formato simple, sin dato científico)"
-165,Respirar lento a la sombra de un árbol en la tarde,Respiración,,,,"por investigar (formato simple, sin dato científico)"
+165,Respirar lento a la sombra de un árbol en la tarde,Respiración,,,,usado (2026-12-08)
 166,Una toalla húmeda y fresca en la nuca después de caminar al sol,Piel,,,,"por investigar (formato simple, sin dato científico)"
+167,"Armar el árbol de Navidad con calma, con una taza de té al lado",Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
+168,Escribir una tarjeta a mano para alguien querido,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
+169,Una vela con aroma a canela o naranja para las tardes de diciembre,Aromas,,,,"por investigar (formato simple, sin dato científico)"
+170,Un baño corto y fresco antes de una cena de fin de año,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
+171,Hidratar las manos después de un día de jardín o de cocina,Piel,,,,"por investigar (formato simple, sin dato científico)"
+172,Un rato de lectura en la terraza cuando cae el sol,Sueño y descanso,,,,"por investigar (formato simple, sin dato científico)"
