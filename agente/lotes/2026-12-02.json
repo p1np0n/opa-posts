@@ -1,0 +1,125 @@
+{
+ "posts": [
+  {
+   "slot": "2026-12-16_0900",
+   "kind": "atemporal",
+   "pillar": "ACCESORIOS 101",
+   "tag": "CAJA ACRÍLICA",
+   "motif": "spotlight",
+   "hue": 180,
+   "big": "CAJA",
+   "title": "Cajas acrílicas para producto sellado",
+   "sub": "Protege tus cajas y ETB sin abrir",
+   "caption": "💎 Accesorios 101: la caja acrílica para producto sellado.\n\nSi coleccionas cajas sin abrir (displays, Elite Trainer Box, colecciones), una caja acrílica transparente las protege y las deja a la vista.\n\n✅ Evita golpes en las esquinas y abolladuras\n✅ Protege del polvo y de las manos\n✅ Muchas traen filtro UV para que el cartón no se decolore\n✅ Se apilan ordenadas en un estante\n\n📏 Antes de comprar, mide tu producto en centímetros (largo, ancho y alto): cada tipo de caja tiene su acrílico a medida.\n\n🛒 Fundas, deck box, carpetas y más en OverPowerArmor.cl\n\n¿Guardas producto sellado? 👇",
+   "tags": "#Accesorios101 #CajaAcrilica #ProductoSellado #TCG #Coleccionismo #OverPowerArmor #Chile"
+  },
+  {
+   "slot": "2026-12-16_2130",
+   "kind": "atemporal",
+   "pillar": "¿SABÍAS QUE?",
+   "tag": "PULL RATE",
+   "motif": "chart",
+   "hue": 40,
+   "big": "%",
+   "title": "¿Qué es el pull rate?",
+   "sub": "Las probabilidades de cada carta",
+   "caption": "🎲 ¿Sabías que el \"pull rate\" es la probabilidad aproximada de que te salga cierta rareza al abrir un sobre?\n\n📌 Datos:\n• Normalmente no es oficial: se calcula abriendo muchas cajas y contando\n• Varía mucho entre juegos, sets e incluso idiomas\n• Por eso dos personas pueden abrir la misma cantidad de sobres y tener resultados muy distintos\n\n💡 Si buscas una carta puntual, muchas veces sale más barato comprarla suelta que abrir sobres hasta que aparezca.\n\n¿Tú abres sobres por la emoción o compras sueltas? 👇",
+   "tags": "#SabiasQue #PullRate #Sobres #TCG #Coleccionismo #OverPowerArmor #Chile"
+  },
+  {
+   "slot": "2026-12-16_1400",
+   "kind": "noticia",
+   "pillar": "NOTICIA",
+   "tag": "POKÉMON TCG",
+   "motif": "shards",
+   "hue": 255,
+   "big": "LATA",
+   "title": "Latas Mega Forces de Pokémon TCG",
+   "sub": "Disponibles desde el 4 de diciembre (EE. UU.)",
+   "caption": "🥫 Pokémon TCG lanzó el 4 de diciembre de 2026 en EE. UU. las latas Mega Forces, en tres diseños: Mega Dragonite ex, Mega Darkrai ex y Mega Zeraora ex.\n\n📦 Cada lata trae:\n• Una carta promo foil del Pokémon de la lata\n• 4 sobres de Pokémon TCG\n• Un código para Pokémon TCG Live\n\nEl mismo día salieron también las latas 30th Celebration ex (Sylveon ex y Greninja ex), con 4 sobres de 30th Celebration cada una.\n\n⚠️ Fechas de EE. UU./inglés. Pueden cambiar y la llegada a Chile depende de la importación y del stock: confírmalo en tu tienda.\n\n🛡️ Para tu promo: funda de 63 × 88 mm y toploader.\n\n¿Qué lata elegirías? 👇",
+   "tags": "#PokemonTCG #MegaForces #Pokemon #TCG #Lanzamientos #OverPowerArmor #Chile"
+  }
+ ],
+ "reels": [
+  {
+   "slot": "2026-12-16_1800",
+   "caption": "🎬 5 datos TCG para tu mesa:\n\n1️⃣ Una secret rare tiene un número mayor al total del set, como 85/80\n2️⃣ Una lata de Pokémon TCG suele traer 4 sobres y una carta promo foil\n3️⃣ Una display de One Piece Card Game trae 24 sobres\n4️⃣ En muchos torneos debes entregar tu lista de mazo escrita\n5️⃣ Las cajas acrílicas con filtro UV evitan que el producto sellado se decolore\n\n¿Cuál no sabías? Comenta el número 👇\n\n🛡️ Protectores, deck box y carpetas en OverPowerArmor.cl\n\n#TCG #CartasColeccionables #Accesorios #ProductoSellado #Torneos #Coleccionismo #OverPowerArmor #Chile",
+   "music": {
+    "bpm": 126,
+    "prog": "d",
+    "seed": 171
+   },
+   "spec": {
+    "intro": [
+     "5",
+     "DATOS TCG",
+     "PARA TU MESA",
+     "¿Cuántos conocías?"
+    ],
+    "outro": [
+     "5 DATOS",
+     "TCG",
+     "¿CUÁL NO SABÍAS?",
+     "Comenta el número"
+    ],
+    "scenes": [
+     {
+      "game": "SECRET RARE",
+      "d": "85",
+      "m": "/ 80",
+      "title": "NÚMERO SECRETO",
+      "sub": "Supera el total del set",
+      "sub2": "Muy buscada por coleccionistas",
+      "hue": 280,
+      "short": "Secret rare",
+      "right": "85/80"
+     },
+     {
+      "game": "LATAS",
+      "d": "4",
+      "m": "SOBRES",
+      "title": "POR LATA",
+      "sub": "Más una carta promo foil",
+      "sub2": "Formato típico de las latas Pokémon",
+      "hue": 255,
+      "short": "Lata Pokémon",
+      "right": "4 sobres"
+     },
+     {
+      "game": "ONE PIECE",
+      "d": "24",
+      "m": "SOBRES",
+      "title": "POR DISPLAY",
+      "sub": "Cada sobre trae 6 cartas",
+      "sub2": "Booster principal en inglés",
+      "hue": 215,
+      "short": "Display One Piece",
+      "right": "24"
+     },
+     {
+      "game": "TORNEO",
+      "d": "1",
+      "m": "LISTA",
+      "title": "DE MAZO",
+      "sub": "Muchas tiendas la piden",
+      "sub2": "Anótala antes de llegar",
+      "hue": 340,
+      "short": "Lista de mazo",
+      "right": "1"
+     },
+     {
+      "game": "ACRÍLICO",
+      "d": "UV",
+      "m": "FILTRO",
+      "title": "CONTRA LA LUZ",
+      "sub": "Evita que el cartón se decolore",
+      "sub2": "Ideal para producto sellado",
+      "hue": 180,
+      "short": "Caja acrílica",
+      "right": "UV"
+     }
+    ]
+   }
+  }
+ ]
+}
