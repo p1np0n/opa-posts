@@ -1,0 +1,125 @@
+{
+ "posts": [
+  {
+   "slot": "2026-12-17_0900",
+   "kind": "atemporal",
+   "pillar": "ACCESORIOS 101",
+   "tag": "CARPETAS",
+   "motif": "pages",
+   "hue": 320,
+   "big": "9",
+   "title": "Carpeta de anillas o de páginas fijas",
+   "sub": "Cuál conviene para tu colección",
+   "caption": "📒 Accesorios 101: carpeta de anillas o carpeta de páginas fijas, ¿cuál elegir?\n\n🔗 Carpeta de anillas\n✅ Puedes agregar, quitar y reordenar hojas\n✅ Crece junto con tu colección\n⚠️ Las cartas cerca de las anillas pueden marcarse si la hoja se dobla: elige anillas en D y no la llenes de más\n\n📕 Carpeta de páginas fijas (cosidas)\n✅ Sin anillas que presionen las cartas\n✅ Muchas traen bolsillos de carga lateral y cierre con elástico o cremallera\n⚠️ La capacidad es fija: cuando se llena, toca comprar otra\n\n📏 Recuerda: una hoja de 9 bolsillos guarda 18 cartas si usas las dos caras, y los bolsillos estándar son para cartas de 63 × 88 mm (con funda delgada).\n\n🛒 Fundas, deck box, carpetas y más en OverPowerArmor.cl\n\n¿Tú usas anillas o páginas fijas? 👇",
+   "tags": "#Accesorios101 #Carpeta #Binder #TCG #Coleccionismo #OverPowerArmor #Chile"
+  },
+  {
+   "slot": "2026-12-17_1400",
+   "kind": "noticia",
+   "pillar": "NOTICIA",
+   "tag": "DIGIMON CARD GAME",
+   "motif": "burst",
+   "hue": 130,
+   "big": "EX-14",
+   "title": "Digimon EX-14 Malevolent VII",
+   "sub": "Extra booster de los Siete Grandes Señores Demonio",
+   "caption": "😈 Digimon Card Game prepara el extra booster EX-14 \"Malevolent VII\", dedicado a los Siete Grandes Señores Demonio (Seven Great Demon Lords).\n\n📌 Lo que se sabe:\n• Los siete Señores Demonio tienen carta, con versiones de arte alternativo en baja probabilidad\n• Celebra los 20 años del manga Digimon Next, con VictoryGreymon y ZeedGarurumon\n• Trae nuevo apoyo para los mazos de Sakuyamon (ST-22) y Shambala (EX-12)\n• Cajas de 24 sobres de 12 cartas, según tiendas en EE. UU.\n\n📅 Fecha estimada por tiendas: enero de 2027 (aún sin fecha confirmada).\n\n⚠️ Fechas de EE. UU./inglés. Pueden cambiar y la llegada a Chile depende de la importación y del stock: confírmalo en tu tienda.\n\n🛡️ Para tus cartas: fundas de 63 × 88 mm.\n\n¿Qué Señor Demonio es tu favorito? 👇",
+   "tags": "#DigimonCardGame #Digimon #EX14 #TCG #Lanzamientos #OverPowerArmor #Chile"
+  },
+  {
+   "slot": "2026-12-17_2130",
+   "kind": "atemporal",
+   "pillar": "¿SABÍAS QUE?",
+   "tag": "CAPA OSCURA",
+   "motif": "layers",
+   "hue": 15,
+   "big": "CORE",
+   "title": "¿Por qué no se ve a través de una carta?",
+   "sub": "La capa oscura dentro del cartón",
+   "caption": "🔦 ¿Sabías que muchas cartas coleccionables tienen una capa oscura en su interior? Va entre la cara delantera y el dorso, y hace que la carta sea opaca.\n\n📌 Datos:\n• Sirve para que no se vea el frente de la carta a contraluz\n• Así nadie puede adivinar qué carta tienes mirando el dorso\n• Si una carta está partida o pelada en el borde, a veces se nota esa capa\n\n💡 Por eso las fundas opacas o de dorso de color también ayudan en torneos: todas tus cartas se ven iguales por detrás.\n\n¿Lo sabías? 👇",
+   "tags": "#SabiasQue #CartasColeccionables #TCG #Curiosidades #OverPowerArmor #Chile"
+  }
+ ],
+ "reels": [
+  {
+   "slot": "2026-12-17_1800",
+   "caption": "🎬 5 lanzamientos TCG que vienen, de diciembre a febrero:\n\n1️⃣ One Piece ST-37 y ST-38 – 18 de diciembre\n2️⃣ Dragon Ball FB-12 – 18 de diciembre\n3️⃣ One Piece EB-06 – 29 de enero\n4️⃣ Magic: Nauctis – 5 de febrero\n5️⃣ Pokémon Flowing Fists – 6 de febrero\n\nLas fechas pueden cambiar y varían según la tienda: confírmalas con la tuya.\n\n¿Cuál esperas más? Comenta el número 👇\n\n🛡️ Protectores, deck box y carpetas en OverPowerArmor.cl\n\n#OnePieceCardGame #DragonBallSuperCardGame #MagicTheGathering #PokemonTCG #TCG #CartasColeccionables #Lanzamientos #OverPowerArmor #Chile",
+   "music": {
+    "bpm": 120,
+    "prog": "c",
+    "seed": 179
+   },
+   "spec": {
+    "intro": [
+     "5",
+     "LANZAMIENTOS",
+     "TCG QUE VIENEN",
+     "De diciembre a febrero"
+    ],
+    "outro": [
+     "¿CUÁL",
+     "ESPERAS MÁS?",
+     "Comenta el número",
+     "OverPowerArmor.cl"
+    ],
+    "scenes": [
+     {
+      "game": "ONE PIECE",
+      "title": "ST-37 Y ST-38",
+      "d": "18",
+      "m": "DIC",
+      "sub": "Mazos de Alabasta y Baroque Works",
+      "sub2": "Versión en inglés",
+      "hue": 215,
+      "short": "One Piece ST-37 y ST-38",
+      "right": "18 DIC"
+     },
+     {
+      "game": "DRAGON BALL",
+      "title": "FB-12 REACH THE GOD",
+      "d": "18",
+      "m": "DIC",
+      "sub": "Fusion World, versión en inglés",
+      "sub2": "Eventos del 18 al 25 de diciembre",
+      "hue": 30,
+      "short": "Dragon Ball FB-12",
+      "right": "18 DIC"
+     },
+     {
+      "game": "ONE PIECE",
+      "title": "EB-06 EAST BLUE",
+      "d": "29",
+      "m": "ENE",
+      "sub": "Extra booster en inglés",
+      "sub2": "Antes: ST-37 y ST-38 en diciembre",
+      "hue": 190,
+      "short": "One Piece EB-06",
+      "right": "29 ENE"
+     },
+     {
+      "game": "MAGIC",
+      "title": "NAUCTIS",
+      "d": "5",
+      "m": "FEB",
+      "sub": "The Sunken Realm",
+      "sub2": "Comienza una nueva historia",
+      "hue": 175,
+      "short": "Magic: Nauctis",
+      "right": "5 FEB"
+     },
+     {
+      "game": "POKÉMON",
+      "title": "FLOWING FISTS",
+      "d": "6",
+      "m": "FEB",
+      "sub": "Debutan los Mega Evolución Z",
+      "sub2": "Mega Lucario Z ex y más",
+      "hue": 30,
+      "short": "Pokémon Flowing Fists",
+      "right": "6 FEB"
+     }
+    ]
+   }
+  }
+ ]
+}
