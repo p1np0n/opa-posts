@@ -153,7 +153,7 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 144,Lavarte las manos con agua tibia y sin apuro al llegar a casa,Hidroterapia,,,,usado (programado nov-dic 2026)
 145,Tomar un vaso de agua apenas te levantas,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
 146,Una ducha corta con la luz apagada y solo la del pasillo,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
-147,Ordenar la mesa de noche antes de dormir,Sueño y descanso,,,,"por investigar (formato simple, sin dato científico)"
+147,Ordenar la mesa de noche antes de dormir,Sueño y descanso,,,,usado (2026-12-09)
 148,Ramitas de eucalipto colgadas en la ducha por el aroma del vapor,Aromas,,,,"por investigar (formato simple, sin dato científico)"
 149,Respirar contando hasta cuatro mientras esperas el agua caliente,Respiración,,,,usado (2026-11-28)
 150,Caminar descalzo sobre el pasto unos minutos,Mente en calma,,,,usado (2026-11-29)
@@ -167,7 +167,7 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 158,Una lista corta de pendientes de diciembre para no cargarlo todo en la cabeza,Mente en calma,,,,usado (2026-12-07)
 159,Un baño tibio después de un día largo de trámites navideños,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
 160,Decir que no a algún compromiso para tener una tarde libre,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
-161,Mojar las muñecas con agua fresca en una tarde de calor,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
+161,Mojar las muñecas con agua fresca en una tarde de calor,Hidroterapia,,,,usado (2026-12-09)
 162,Dejar una jarra de agua con hojas de menta en el refrigerador,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
 163,"Bajar el ritmo después de la once en las noches de calor, con luces suaves",Sueño y descanso,,,,"por investigar (formato simple, sin dato científico)"
 164,Un ventilador y la ventana abierta un rato antes de acostarte para refrescar la pieza,Sueño y descanso,,,,"por investigar (formato simple, sin dato científico)"
@@ -179,3 +179,8 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 170,Un baño corto y fresco antes de una cena de fin de año,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
 171,Hidratar las manos después de un día de jardín o de cocina,Piel,,,,"por investigar (formato simple, sin dato científico)"
 172,Un rato de lectura en la terraza cuando cae el sol,Sueño y descanso,,,,"por investigar (formato simple, sin dato científico)"
+173,Mirar la puesta de sol sin el celular en la mano,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
+174,Una once liviana con fruta fresca en las tardes de calor,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
+175,"Salir al patio o al balcón cuando refresca, al caer la noche",Respiración,,,,"por investigar (formato simple, sin dato científico)"
+176,"Una ducha tibia, no fría, antes de dormir en noches calurosas",Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
+177,Hojas de albahaca en la cocina por su aroma fresco,Aromas,,,,"por investigar (formato simple, sin dato científico)"
