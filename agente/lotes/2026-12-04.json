@@ -1,0 +1,125 @@
+{
+ "posts": [
+  {
+   "slot": "2026-12-18_0900",
+   "kind": "atemporal",
+   "pillar": "TIPS",
+   "tag": "ENSEÑAR",
+   "motif": "stack",
+   "hue": 60,
+   "big": "1ª",
+   "title": "Cómo enseñar a jugar a alguien nuevo",
+   "sub": "Para que su primera partida sea buena",
+   "caption": "🧑‍🏫 Tips para enseñar a jugar a alguien que nunca ha jugado un TCG:\n\n1️⃣ Usa mazos sencillos y parejos, como dos mazos de inicio (starter decks)\n2️⃣ Explica solo lo básico: cómo se gana, el turno y cómo se ataca. Lo demás aparece jugando\n3️⃣ Juega con las cartas boca arriba la primera partida y piensa en voz alta\n4️⃣ Deja que corrija sus jugadas sin castigarlo por errores\n5️⃣ Partidas cortas: mejor dos rápidas que una de una hora\n6️⃣ Al final, pregúntale qué carta le gustó más: así sabrás qué mazo recomendarle\n\n🛡️ Si le regalas su primer mazo, súmale fundas de 63 × 88 mm y un deck box para que lo cuide desde el día uno.\n\n🛒 Fundas, deck box, carpetas y más en OverPowerArmor.cl\n\n¿Quién te enseñó a jugar a ti? 👇",
+   "tags": "#Tips #TCG #NuevosJugadores #JuegosDeCartas #Comunidad #OverPowerArmor #Chile"
+  },
+  {
+   "slot": "2026-12-18_1400",
+   "kind": "noticia",
+   "pillar": "NOTICIA",
+   "tag": "YU-GI-OH! TCG",
+   "motif": "rays",
+   "hue": 270,
+   "big": "HERO",
+   "title": "Structure Deck: HERO Force",
+   "sub": "Edición todo foil, febrero de 2027",
+   "caption": "🦸 Konami anunció Structure Deck: HERO Force (All-Foil Edition) para Yu-Gi-Oh! TCG, con los HÉROES de Jaden y Aster de la era GX.\n\n📌 Lo que se sabe:\n• Mazo de 55 cartas (40 del mazo principal y 15 del Extra Deck), todas foil según la ficha oficial en inglés\n• Incluye 2 cartas Ultra Rare adicionales y 1 carta bonus (Secret Rare, con opción de Starlight Rare)\n• Monstruos Elemental HERO, Destiny HERO, Masked HERO y Vision HERO\n• Llega junto al lanzamiento del videojuego Yu-Gi-Oh! TAG FORCE GX\n\n📅 Fecha en tiendas: 26 de febrero de 2027 (Norteamérica), con eventos en tiendas oficiales desde el 24 de febrero.\n\n⚠️ Fechas de EE. UU./inglés. Pueden cambiar y la llegada a Chile depende de la importación y del stock: confírmalo en tu tienda.\n\n🛡️ Para cartas de Yu-Gi-Oh!: fundas japonesas pequeñas de 59 × 86 mm.\n\n¿Jugaste con HÉROES en su época? 👇",
+   "tags": "#YuGiOh #YuGiOhTCG #HEROForce #TCG #Lanzamientos #OverPowerArmor #Chile"
+  },
+  {
+   "slot": "2026-12-18_2130",
+   "kind": "atemporal",
+   "pillar": "¿SABÍAS QUE?",
+   "tag": "ESQUINAS",
+   "motif": "pentagon",
+   "hue": 200,
+   "big": "R",
+   "title": "¿Por qué las cartas tienen esquinas redondeadas?",
+   "sub": "Un detalle que las hace durar más",
+   "caption": "🔵 ¿Sabías que las esquinas redondeadas de las cartas no son solo estética?\n\n📌 Datos:\n• Una esquina recta se dobla y se pela mucho más rápido al barajar\n• La curva reparte el roce y evita que la carta se enganche en la funda o en la mano\n• Por eso las fundas también vienen con las esquinas redondeadas, a la medida de la carta\n\n💡 Aun así, las esquinas son lo primero que se desgasta: una carta con esquinas perfectas vale más para un coleccionista.\n\n¿Revisas las esquinas cuando compras una carta? 👇",
+   "tags": "#SabiasQue #CartasColeccionables #TCG #Curiosidades #OverPowerArmor #Chile"
+  }
+ ],
+ "reels": [
+  {
+   "slot": "2026-12-18_1800",
+   "caption": "🎬 5 datos TCG para tu mesa:\n\n1️⃣ La carta japonesa pequeña (como Yu-Gi-Oh!) mide 59 × 86 mm\n2️⃣ Un mazo de Commander (Magic) tiene 100 cartas, una copia de cada una\n3️⃣ Una carpeta de 20 hojas con 9 bolsillos guarda 360 cartas\n4️⃣ Un playmat típico mide 60 × 35 cm\n5️⃣ El estado de una carta va de NM a DMG en 5 niveles\n\n¿Cuál no sabías? Comenta el número 👇\n\n🛡️ Protectores, deck box y carpetas en OverPowerArmor.cl\n\n#TCG #CartasColeccionables #Accesorios #Medidas #Carpetas #Coleccionismo #OverPowerArmor #Chile",
+   "music": {
+    "bpm": 124,
+    "prog": "a",
+    "seed": 187
+   },
+   "spec": {
+    "intro": [
+     "5",
+     "DATOS TCG",
+     "PARA TU MESA",
+     "¿Cuántos conocías?"
+    ],
+    "outro": [
+     "5 DATOS",
+     "TCG",
+     "¿CUÁL NO SABÍAS?",
+     "Comenta el número"
+    ],
+    "scenes": [
+     {
+      "game": "YU-GI-OH!",
+      "d": "59",
+      "m": "× 86",
+      "title": "MILÍMETROS",
+      "sub": "Carta japonesa pequeña",
+      "sub2": "Funda distinta a la estándar",
+      "hue": 270,
+      "short": "Carta japonesa",
+      "right": "59 × 86"
+     },
+     {
+      "game": "COMMANDER",
+      "d": "100",
+      "m": "CARTAS",
+      "title": "POR MAZO",
+      "sub": "Una copia de cada carta",
+      "sub2": "Formato multijugador de Magic",
+      "hue": 15,
+      "short": "Mazo Commander",
+      "right": "100"
+     },
+     {
+      "game": "CARPETA",
+      "d": "360",
+      "m": "CARTAS",
+      "title": "EN 20 HOJAS",
+      "sub": "Hojas de 9 bolsillos",
+      "sub2": "Usando las dos caras",
+      "hue": 320,
+      "short": "Carpeta de 20 hojas",
+      "right": "360"
+     },
+     {
+      "game": "PLAYMAT",
+      "d": "60",
+      "m": "× 35",
+      "title": "CENTÍMETROS",
+      "sub": "Medida típica",
+      "sub2": "Con base de goma",
+      "hue": 130,
+      "short": "Largo de un playmat",
+      "right": "60 × 35"
+     },
+     {
+      "game": "ESTADO",
+      "d": "5",
+      "m": "NIVELES",
+      "title": "DE NM A DMG",
+      "sub": "Escala de estado",
+      "sub2": "NM, LP, MP, HP y DMG",
+      "hue": 60,
+      "short": "Escala de estado",
+      "right": "5"
+     }
+    ]
+   }
+  }
+ ]
+}
