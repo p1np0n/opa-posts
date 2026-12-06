@@ -93,7 +93,7 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 87,Poner la alarma con un sonido suave y no estridente,Sueño y descanso,,,,usado 2026-11-14 2100 (formato simple)
 88,Una taza de agua tibia con rodaja de limón por la mañana,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
 89,Frotar suavemente las manos con crema y respirar su aroma,Piel y baño,,,,usado 2026-11-19 1200 (formato simple)
-90,Mirar el atardecer sin pantallas unos minutos,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
+90,Mirar el atardecer sin pantallas unos minutos,Mente en calma,,,,"descartado (parecido a puesta de sol sin celular, 2026-12-13)"
 91,Dejar la tetera lista junto a la ventana para la tarde,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
 92,Un vaso de agua con una rodaja de pepino en el baño,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
 93,Escuchar el sonido de la lluvia o el viento unos minutos,Mente en calma,,,,usado (programado nov-dic 2026)
@@ -163,7 +163,7 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 154,Agua fresca con hojas de menta y rodajas de pepino en el refrigerador,Plantas y té,,,,descartado (parecido a jarra de agua con limón o pepino)
 155,Regar las plantas al atardecer y sentir el olor a tierra húmeda,Aromas,,,,usado (2026-12-08)
 156,Hacer una pausa de cinco minutos entre tantas compras de fin de año,Mente en calma,,,,usado (2026-12-10)
-157,"Envolver regalos con calma, con música suave de fondo",Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
+157,"Envolver regalos con calma, con música suave de fondo",Hábitos simples,,,,usado (2026-12-12)
 158,Una lista corta de pendientes de diciembre para no cargarlo todo en la cabeza,Mente en calma,,,,usado (2026-12-07)
 159,Un baño tibio después de un día largo de trámites navideños,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
 160,Decir que no a algún compromiso para tener una tarde libre,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
@@ -179,17 +179,22 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 170,Un baño corto y fresco antes de una cena de fin de año,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
 171,Hidratar las manos después de un día de jardín o de cocina,Piel,,,,"por investigar (formato simple, sin dato científico)"
 172,Un rato de lectura en la terraza cuando cae el sol,Sueño y descanso,,,,"por investigar (formato simple, sin dato científico)"
-173,Mirar la puesta de sol sin el celular en la mano,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
+173,Mirar la puesta de sol sin el celular en la mano,Mente en calma,,,,usado (2026-12-13)
 174,Una once liviana con fruta fresca en las tardes de calor,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
 175,"Salir al patio o al balcón cuando refresca, al caer la noche",Respiración,,,,"por investigar (formato simple, sin dato científico)"
 176,"Una ducha tibia, no fría, antes de dormir en noches calurosas",Hidroterapia,,,,"descartado (parecido a ducha tibia en noches calurosas, 2026-12-05)"
 177,Hojas de albahaca en la cocina por su aroma fresco,Aromas,,,,descartado (ya publicado el 2026-11-05)
 178,Una tarde de picnic en la plaza con algo fresco para tomar,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
 179,Escuchar los grillos o los sonidos de la noche de verano antes de dormir,Mente en calma,,,,usado (2026-12-11)
-180,Un paño frío sobre los ojos después de un día de mucha pantalla,Piel,,,,"por investigar (formato simple, sin dato científico)"
-181,"Respirar profundo al salir temprano, cuando el aire todavía está fresco",Respiración,,,,"por investigar (formato simple, sin dato científico)"
+180,Un paño frío sobre los ojos después de un día de mucha pantalla,Piel,,,,usado (2026-12-13)
+181,"Respirar profundo al salir temprano, cuando el aire todavía está fresco",Respiración,,,,usado (2026-12-12)
 182,Una infusión fría de hierbas preparada en la mañana para la tarde,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
 183,Una siesta corta a la sombra en una tarde de fin de semana,Sueño y descanso,,,,"por investigar (formato simple, sin dato científico)"
 184,"Tomar agua seguido en los días de calor, con una botella siempre a mano",Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
 185,Bajar las luces de la casa media hora antes de acostarte,Sueño y descanso,,,,"por investigar (formato simple, sin dato científico)"
 186,Un baño de tina tibio con la ventana abierta en una noche fresca,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
+187,Dejar el delantal colgado y sentarte un momento después de cocinar la cena navideña,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
+188,Un baño de pies fresco después de un día largo de pie en diciembre,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
+189,Una ramita de romero en la mesa por su aroma,Aromas,,,,"por investigar (formato simple, sin dato científico)"
+190,Caminar descalzo por la casa en las tardes de calor,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
+191,Protector solar como parte de la rutina de la mañana en verano,Piel,,,,"por investigar (formato simple, sin dato científico)"
