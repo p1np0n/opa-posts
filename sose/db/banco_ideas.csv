@@ -190,8 +190,8 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 181,"Respirar profundo al salir temprano, cuando el aire todavía está fresco",Respiración,,,,usado (2026-12-12)
 182,Una infusión fría de hierbas preparada en la mañana para la tarde,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
 183,Una siesta corta a la sombra en una tarde de fin de semana,Sueño y descanso,,,,"por investigar (formato simple, sin dato científico)"
-184,"Tomar agua seguido en los días de calor, con una botella siempre a mano",Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
-185,Bajar las luces de la casa media hora antes de acostarte,Sueño y descanso,,,,"por investigar (formato simple, sin dato científico)"
+184,"Tomar agua seguido en los días de calor, con una botella siempre a mano",Hábitos simples,,,,usado (2026-12-15)
+185,Bajar las luces de la casa media hora antes de acostarte,Sueño y descanso,,,,usado (2026-12-15)
 186,Un baño de tina tibio con la ventana abierta en una noche fresca,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
 187,Dejar el delantal colgado y sentarte un momento después de cocinar la cena navideña,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
 188,Un baño de pies fresco después de un día largo de pie en diciembre,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
@@ -204,3 +204,8 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 195,Dormirte escuchando sonido suave de lluvia o de mar,Sueño y descanso,,,,"por investigar (formato simple, sin dato científico)"
 196,Respirar lento mientras esperas en una fila de compras navideñas,Respiración,,,,"por investigar (formato simple, sin dato científico)"
 197,Hidratar los pies antes de dormir en temporada de sandalias,Piel,,,,"por investigar (formato simple, sin dato científico)"
+198,Preparar una bebida fresca de hierbas para compartir en la terraza,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
+199,Ventilar la casa temprano en la mañana antes de que suba el calor,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
+200,Un momento de silencio con una vela apagada mirando la luz de la tarde,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
+201,Poner una toalla fría en el cuello después de caminar bajo el sol,Piel,,,,"por investigar (formato simple, sin dato científico)"
+202,Sentarte con las piernas en alto un rato al final del día,Respiración,,,,"por investigar (formato simple, sin dato científico)"
