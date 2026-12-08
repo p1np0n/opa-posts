@@ -1,0 +1,125 @@
+{
+ "posts": [
+  {
+   "slot": "2026-12-22_0900",
+   "kind": "atemporal",
+   "pillar": "ACCESORIOS 101",
+   "tag": "FUNDAS",
+   "motif": "tags",
+   "hue": 205,
+   "big": "¿YA?",
+   "title": "¿Cada cuánto cambiar tus fundas?",
+   "sub": "Señales de que ya les toca",
+   "caption": "🔄 Accesorios 101: ¿cada cuánto se cambian las fundas de un mazo?\n\nNo hay una fecha fija: depende de cuánto juegues. Estas son las señales:\n\n1️⃣ Los bordes están blancos, abiertos o rotos\n2️⃣ Algunas fundas se ven más gastadas que otras (en torneo, eso puede marcar cartas)\n3️⃣ Al barajar se pegan o se sienten ásperas\n4️⃣ Tienen manchas o polvo que ya no salen\n5️⃣ Las cartas quedan sueltas o arqueadas dentro\n\n💡 Si juegas todas las semanas, revisa tus fundas cada mes. Y cambia siempre el mazo completo, no solo las dañadas, para que todas se vean iguales.\n\n🛒 Fundas, deck box, carpetas y más en OverPowerArmor.cl\n\n¿Cada cuánto cambias las tuyas? 👇",
+   "tags": "#Accesorios101 #Fundas #Sleeves #TCG #Torneos #OverPowerArmor #Chile"
+  },
+  {
+   "slot": "2026-12-22_1400",
+   "kind": "noticia",
+   "pillar": "NOTICIA",
+   "tag": "POKÉMON TCG",
+   "motif": "sunburst",
+   "hue": 55,
+   "big": "27 FEB",
+   "title": "Pokémon Day 2027 Collection",
+   "sub": "Promo de Pikachu foil con sello especial",
+   "caption": "⚡ Pokémon TCG prepara la Pokémon Day 2027 Collection, para celebrar el Día de Pokémon (27 de febrero).\n\n📦 Trae, según la información publicada:\n• Una carta promo foil de Pikachu con sello conmemorativo \"Pokémon Day 2027\"\n• 3 sobres de Pokémon TCG (aún sin confirmar de qué sets)\n• Una moneda coleccionable\n• Un código para Pokémon TCG Live\n\n📅 Salida en EE. UU.: 29 de enero de 2027, a USD 14,99.\n\n⚠️ Fechas de EE. UU./inglés. Pueden cambiar y la llegada a Chile depende de la importación y del stock: confírmalo en tu tienda.\n\n🛡️ Para tu promo: funda de 63 × 88 mm y toploader.\n\n¿Coleccionas las promos de Pikachu? 👇",
+   "tags": "#PokemonTCG #PokemonDay #Pikachu #Pokemon #TCG #Lanzamientos #OverPowerArmor #Chile"
+  },
+  {
+   "slot": "2026-12-22_2130",
+   "kind": "atemporal",
+   "pillar": "¿SABÍAS QUE?",
+   "tag": "REVERSE",
+   "motif": "glare",
+   "hue": 290,
+   "big": "REV",
+   "title": "¿Qué es una carta reverse holo?",
+   "sub": "El brillo que va al revés",
+   "caption": "🔁 ¿Sabías que en Pokémon TCG existe la versión \"reverse holo\"? En una holo normal brilla la ilustración; en la reverse holo brilla todo el resto de la carta y el dibujo queda sin brillo.\n\n📌 Datos:\n• Suele salir al menos una por sobre en los sets en inglés\n• Casi cualquier carta del set puede tener su versión reverse holo\n• Se juega igual que la versión normal: solo cambia el acabado\n\n💡 Por ser foil, se curva con más facilidad: guárdala enfundada y lejos de la humedad.\n\n¿Te gustan más las holo o las reverse holo? 👇",
+   "tags": "#SabiasQue #PokemonTCG #ReverseHolo #TCG #Coleccionismo #OverPowerArmor #Chile"
+  }
+ ],
+ "reels": [
+  {
+   "slot": "2026-12-22_1800",
+   "caption": "🎬 5 datos TCG para tu mesa:\n\n1️⃣ En One Piece Card Game el mazo es de 50 cartas más 1 Líder\n2️⃣ En Magic, el sideboard suele tener hasta 15 cartas\n3️⃣ Un playmat suele tener unos 2 mm de grosor\n4️⃣ El mazo principal de Yu-Gi-Oh! va de 40 a 60 cartas\n5️⃣ Un sobre de sílica gel en tu caja ayuda a evitar cartas arqueadas\n\n¿Cuál no sabías? Comenta el número 👇\n\n🛡️ Protectores, deck box y carpetas en OverPowerArmor.cl\n\n#TCG #CartasColeccionables #Accesorios #Mazos #Humedad #Coleccionismo #OverPowerArmor #Chile",
+   "music": {
+    "bpm": 120,
+    "prog": "b",
+    "seed": 211
+   },
+   "spec": {
+    "intro": [
+     "5",
+     "DATOS TCG",
+     "PARA TU MESA",
+     "¿Cuántos conocías?"
+    ],
+    "outro": [
+     "5 DATOS",
+     "TCG",
+     "¿CUÁL NO SABÍAS?",
+     "Comenta el número"
+    ],
+    "scenes": [
+     {
+      "game": "ONE PIECE",
+      "d": "50",
+      "m": "+ 1",
+      "title": "LÍDER",
+      "sub": "Mazo de One Piece Card Game",
+      "sub2": "Más la carta de Líder",
+      "hue": 215,
+      "short": "Mazo One Piece",
+      "right": "50 + 1"
+     },
+     {
+      "game": "MAGIC",
+      "d": "15",
+      "m": "CARTAS",
+      "title": "SIDEBOARD",
+      "sub": "Para cambiar entre partidas",
+      "sub2": "En formatos competitivos",
+      "hue": 20,
+      "short": "Sideboard de Magic",
+      "right": "15"
+     },
+     {
+      "game": "PLAYMAT",
+      "d": "2",
+      "m": "MM",
+      "title": "DE GROSOR",
+      "sub": "Medida típica",
+      "sub2": "Base de goma antideslizante",
+      "hue": 130,
+      "short": "Grosor de playmat",
+      "right": "2 mm"
+     },
+     {
+      "game": "YU-GI-OH!",
+      "d": "40",
+      "m": "A 60",
+      "title": "CARTAS",
+      "sub": "Mazo principal",
+      "sub2": "Más el Extra Deck",
+      "hue": 270,
+      "short": "Mazo Yu-Gi-Oh!",
+      "right": "40 a 60"
+     },
+     {
+      "game": "SÍLICA",
+      "d": "1",
+      "m": "SOBRE",
+      "title": "EN TU CAJA",
+      "sub": "Contra la humedad",
+      "sub2": "Evita cartas arqueadas",
+      "hue": 180,
+      "short": "Sílica gel",
+      "right": "1"
+     }
+    ]
+   }
+  }
+ ]
+}
