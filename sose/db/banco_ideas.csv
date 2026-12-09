@@ -181,7 +181,7 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 172,Un rato de lectura en la terraza cuando cae el sol,Sueño y descanso,,,,"por investigar (formato simple, sin dato científico)"
 173,Mirar la puesta de sol sin el celular en la mano,Mente en calma,,,,usado (2026-12-13)
 174,Una once liviana con fruta fresca en las tardes de calor,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
-175,"Salir al patio o al balcón cuando refresca, al caer la noche",Respiración,,,,"por investigar (formato simple, sin dato científico)"
+175,"Salir al patio o al balcón cuando refresca, al caer la noche",Respiración,,,,usado (2026-12-16)
 176,"Una ducha tibia, no fría, antes de dormir en noches calurosas",Hidroterapia,,,,"descartado (parecido a ducha tibia en noches calurosas, 2026-12-05)"
 177,Hojas de albahaca en la cocina por su aroma fresco,Aromas,,,,descartado (ya publicado el 2026-11-05)
 178,Una tarde de picnic en la plaza con algo fresco para tomar,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
@@ -198,7 +198,7 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 189,Una ramita de romero en la mesa por su aroma,Aromas,,,,"por investigar (formato simple, sin dato científico)"
 190,Caminar descalzo por la casa en las tardes de calor,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
 191,Protector solar como parte de la rutina de la mañana en verano,Piel,,,,"por investigar (formato simple, sin dato científico)"
-192,Escribir tus intenciones para el año nuevo en una tarde tranquila,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
+192,Escribir tus intenciones para el año nuevo en una tarde tranquila,Mente en calma,,,,usado (2026-12-16)
 193,Una infusión de cedrón tibia o fría en una tarde de verano,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
 194,Caminar de noche por el barrio para mirar las luces navideñas,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
 195,Dormirte escuchando sonido suave de lluvia o de mar,Sueño y descanso,,,,"por investigar (formato simple, sin dato científico)"
@@ -209,3 +209,8 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 200,Un momento de silencio con una vela apagada mirando la luz de la tarde,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
 201,Poner una toalla fría en el cuello después de caminar bajo el sol,Piel,,,,"por investigar (formato simple, sin dato científico)"
 202,Sentarte con las piernas en alto un rato al final del día,Respiración,,,,"por investigar (formato simple, sin dato científico)"
+203,Un vaso de agua tibia con limón antes del primer café de la mañana,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
+204,Pasar la mano por una planta del jardín y oler sus hojas al regarla,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
+205,Escuchar el sonido de la lluvia o del viento desde la ventana abierta,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
+206,Una crema humectante ligera en la cara antes de salir al sol,Piel,,,,"por investigar (formato simple, sin dato científico)"
+207,Dejar la mesa puesta con una flor fresca para la cena en familia,Aromas,,,,"por investigar (formato simple, sin dato científico)"
