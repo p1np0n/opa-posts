@@ -1,0 +1,125 @@
+{
+ "posts": [
+  {
+   "slot": "2026-12-25_0900",
+   "kind": "atemporal",
+   "pillar": "ACCESORIOS 101",
+   "tag": "GUANTES",
+   "motif": "rays",
+   "hue": 20,
+   "big": "GUANTES",
+   "title": "¿Usar guantes al jugar o coleccionar?",
+   "sub": "Cuándo sí y cuándo no",
+   "caption": "🧤 Accesorios 101: ¿conviene usar guantes con tus cartas?\n\n✅ Sí, si tienes cartas valiosas o de arte delicado: evitan huellas y grasa\n✅ Sí, si las manipulas mucho en una feria o al revisar sellos\n⚠️ No, si juegas torneos: en muchos eventos los guantes pueden hacer difícil barajar o separar cartas\n⚠️ Tampoco ayudan si la mano está sudada: la humedad se queda en el guante y pasa a la carta\n\n💡 Lo que más protege sin complicar nada: lavarte las manos y tomar la carta por los bordes.\n\n🛡️ Y siempre enfundada: funda de 63 × 88 mm para carta estándar.\n\n🛒 Fundas, deck box, carpetas y más en OverPowerArmor.cl\n\n¿Usas guantes para jugar o coleccionar? 👇",
+   "tags": "#Accesorios101 #TCG #CuidadoDeCartas #Coleccionismo #Torneos #OverPowerArmor #Chile"
+  },
+  {
+   "slot": "2026-12-25_1400",
+   "kind": "noticia",
+   "pillar": "NOTICIA",
+   "tag": "RIFTBOUND",
+   "motif": "burst",
+   "hue": 200,
+   "big": "2027",
+   "title": "Riftbound: The Reckoning",
+   "sub": "Séptimo set del TCG de League of Legends, fecha de una fuente",
+   "caption": "⚔️ Riot Games tiene en calendario The Reckoning, el séptimo set de Riftbound, con salida anunciada para el 30 de abril de 2027.\n\n📌 Lo que se sabe (según una fuente de calendario):\n• 264 cartas nuevas, con 67 de arte showcase\n• Nueve nuevos Campeones, con Aurelion Sol, Cho'Gath, Shyvana, Vayne y Zilean confirmados\n• Productos: sobres, displays, mazos de Campeón para Shyvana y Vayne, Vault y kits de Pre-Rift\n\n📅 Pre-Rift: del 23 al 29 de abril de 2027. Precio: sin confirmar.\n\n⚠️ Fechas de EE. UU./inglés. Pueden cambiar y la llegada a Chile depende de la importación y del stock: confírmalo en tu tienda.\n\n🛡️ Para tus cartas de Riftbound: fundas de 63 × 88 mm.\n\n¿Cuál de los Campeones te gustaría ver? 👇",
+   "tags": "#Riftbound #LeagueOfLegends #TCG #Lanzamientos #OverPowerArmor #Chile"
+  },
+  {
+   "slot": "2026-12-25_2130",
+   "kind": "atemporal",
+   "pillar": "¿SABÍAS QUE?",
+   "tag": "HÁBITOS",
+   "motif": "pages",
+   "hue": 290,
+   "big": "HÁBITO",
+   "title": "Un tip de tu carpeta",
+   "sub": "Por qué conviene revisarla cada cierto tiempo",
+   "caption": "🗂️ ¿Sabías que revisar tu carpeta cada cierto tiempo evita sorpresas? Las cartas pueden pegarse o marcarse con el roce, y el problema suele aparecer en las hojas de los bordes.\n\n📌 Datos:\n• Revisa las hojas de los extremos, que se doblan y aplastan más\n• Si una carta queda pegada a la hoja, no la tires: sepárala despacio\n• Mantén la carpeta de pie o plana, nunca apilada con peso encima\n\n💡 Una revisión rápida cada tres o cuatro meses te ahorra más de un dolor de cabeza.\n\n¿Cada cuánto revisas tu colección? 👇",
+   "tags": "#SabiasQue #CartasColeccionables #TCG #Carpetas #OverPowerArmor #Chile"
+  }
+ ],
+ "reels": [
+  {
+   "slot": "2026-12-25_1800",
+   "caption": "🎬 5 lanzamientos TCG que vienen, de enero a abril:\n\n1️⃣ Riftbound The Reckoning – 30 de abril (EE. UU.)\n2️⃣ Union Arena Gurren Lagann – 22 de enero\n3️⃣ Gundam Card Game GD07 – 29 de enero\n4️⃣ Riftbound Legacy – 29 de enero\n5️⃣ Magic Nauctis – 5 de febrero\n\nLas fechas pueden cambiar y varían según la tienda: confírmalas con la tuya.\n\n¿Cuál esperas más? Comenta el número 👇\n\n🛡️ Protectores, deck box y carpetas en OverPowerArmor.cl\n\n#Riftbound #UnionArena #GundamCardGame #MagicTheGathering #TCG #TCG #CartasColeccionables #Lanzamientos #OverPowerArmor #Chile",
+   "music": {
+    "bpm": 119,
+    "prog": "b",
+    "seed": 237
+   },
+   "spec": {
+    "intro": [
+     "5",
+     "LANZAMIENTOS",
+     "TCG QUE VIENEN",
+     "De enero a abril"
+    ],
+    "outro": [
+     "¿CUÁL",
+     "ESPERAS MÁS?",
+     "Comenta el número",
+     "OverPowerArmor.cl"
+    ],
+    "scenes": [
+     {
+      "game": "RIFTBOUND",
+      "title": "THE RECKONING",
+      "d": "30",
+      "m": "ABR",
+      "sub": "Séptimo set (fecha de una fuente)",
+      "sub2": "Pre-Rift del 23 al 29 de abril",
+      "hue": 200,
+      "short": "Riftbound The Reckoning",
+      "right": "30 ABR"
+     },
+     {
+      "game": "UNION ARENA",
+      "title": "GURREN LAGANN",
+      "d": "22",
+      "m": "ENE",
+      "sub": "Booster UE26BT en inglés",
+      "sub2": "Pre-release desde el 15 de enero",
+      "hue": 50,
+      "short": "Union Arena Gurren Lagann",
+      "right": "22 ENE"
+     },
+     {
+      "game": "GUNDAM",
+      "title": "BLAZING FIST",
+      "d": "29",
+      "m": "ENE",
+      "sub": "Booster GD07 en inglés",
+      "sub2": "Debuta The 08th MS Team",
+      "hue": 10,
+      "short": "Gundam Card Game GD07",
+      "right": "29 ENE"
+     },
+     {
+      "game": "RIFTBOUND",
+      "title": "LEGACY",
+      "d": "29",
+      "m": "ENE",
+      "sub": "Sexto set del TCG de LoL",
+      "sub2": "Pre-Rift del 22 al 28 de enero",
+      "hue": 42,
+      "short": "Riftbound Legacy",
+      "right": "29 ENE"
+     },
+     {
+      "game": "MAGIC",
+      "title": "NAUCTIS",
+      "d": "5",
+      "m": "FEB",
+      "sub": "The Sunken Realm",
+      "sub2": "Comienza una nueva historia",
+      "hue": 175,
+      "short": "Magic: Nauctis",
+      "right": "5 FEB"
+     }
+    ]
+   }
+  }
+ ]
+}
