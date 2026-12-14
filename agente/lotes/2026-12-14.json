@@ -1,0 +1,61 @@
+{
+ "posts": [
+  {
+   "slot": "2026-12-28_0900",
+   "kind": "atemporal",
+   "pillar": "ACCESORIOS 101",
+   "tag": "TOPLOADER",
+   "motif": "ruler",
+   "hue": 110,
+   "big": "TOP",
+   "title": "Toploader: cuándo sí y cuándo no",
+   "sub": "Protección rígida para cartas valiosas",
+   "caption": "🛡️ Accesorios 101: el toploader.\n\nEs un marco rígido de plástico que protege la carta de dobleces, golpes y apoyos. Siempre va con una funda adentro.\n\n✅ Ideal para enviar cartas por correo o en un paquete\n✅ Muy útil para cartas valiosas o con arte delicado\n✅ Puedes guardarlo dentro de una carpeta si entra bien\n\n⚠️ No es lo más práctico para jugar: sacar y guardar la carta toma más tiempo, y en algunos torneos no se permite usarlos.\n\n📏 Para carta estándar (63 × 88 mm) busca un toploader de tamaño estándar, y revisa siempre que la funda entre sin forzarla.\n\n¿Lo usas para guardar o para enviar? 👇\n\n🛒 Fundas, toploaders y más en OverPowerArmor.cl",
+   "tags": "#Accesorios101 #Toploader #Fundas #TCG #Coleccionismo #OverPowerArmor #Chile"
+  },
+  {
+   "slot": "2026-12-28_1400",
+   "kind": "noticia",
+   "pillar": "NOTICIA",
+   "tag": "DRAGON BALL SUPER",
+   "motif": "trophy",
+   "hue": 280,
+   "big": "FB14",
+   "title": "Dragon Ball Super CG: FB14 Another World",
+   "sub": "Booster en inglés con fecha para el 30 de julio de 2027",
+   "caption": "🐉 Dragon Ball Super Card Game: Fusion World anunció su Booster Set 14 (FB14), llamado \"Another World\".\n\n📌 Lo que se sabe:\n• Son unas 123 cartas, con 5 líderes nuevos\n• Trae Assassins con habilidades propias y una nueva mecánica\n• Cada display tiene 24 sobres de 12 cartas\n\n📅 Fecha: 30 de julio de 2027, según el calendario de Bandai.\n\n⚠️ Fechas de EE. UU./inglés. Pueden cambiar y la llegada a Chile depende de la importación y del stock: confírmalo en tu tienda.\n\n🛡️ Para tus cartas de Dragon Ball: fundas de 63 × 88 mm.\n\n¿Qué líder te gustaría ver? 👇",
+   "tags": "#DragonBallSuper #FusionWorld #FB14 #TCG #Lanzamientos #OverPowerArmor #Chile"
+  },
+  {
+   "slot": "2026-12-28_2130",
+   "kind": "atemporal",
+   "pillar": "¿SABÍAS QUE?",
+   "tag": "POKÉMON",
+   "motif": "moonrings",
+   "hue": 190,
+   "big": "NOMBRE",
+   "title": "¿De dónde viene \"Pokémon\"?",
+   "sub": "Un nombre que nació en Japón",
+   "caption": "🔤 ¿Sabías que \"Pokémon\" es una contracción de \"Pocket Monsters\", monstruos de bolsillo?\n\n📌 Datos:\n• Es el título con el que se conoció la franquicia en Japón\n• El juego de cartas salió en Japón en 1996\n• Hoy el nombre se usa igual en el videojuego, las series y el TCG\n\n💡 Si coleccionas, revisa el idioma de cada carta antes de comprar: una japonesa y una inglesa pueden tener precios muy distintos.\n\n¿Qué fue lo primero que conociste de Pokémon? 👇",
+   "tags": "#SabiasQue #Pokemon #TCG #CartasColeccionables #OverPowerArmor #Chile"
+  }
+ ],
+ "reels": [
+  {
+   "slot": "2026-12-28_1800",
+   "caption": "🎬 5 datos TCG para tu mesa:\n\n1️⃣ Magic: The Gathering salió en 1993, creado por Richard Garfield\n2️⃣ Un mazo de Magic o de Pokémon suele tener 60 cartas\n3️⃣ Una caja de Pokémon TCG en inglés suele traer 36 sobres\n4️⃣ Cada lata Mega Forces trae 4 sobres de Pokémon TCG\n5️⃣ Pokémon TCG se lanzó en Japón en 1996\n\n¿Cuál no sabías? Comenta el número 👇\n\n🛡️ Protectores, deck box y carpetas en OverPowerArmor.cl\n\n#TCG #CartasColeccionables #Accesorios #Coleccionismo #Pokemon #Magic #OverPowerArmor #Chile",
+   "music": {"bpm": 116, "prog": "a", "seed": 318},
+   "spec": {
+    "intro": ["5", "DATOS TCG", "PARA TU MESA", "¿Cuántos conocías?"],
+    "outro": ["5 DATOS", "TCG", "¿CUÁL NO SABÍAS?", "Comenta el número"],
+    "scenes": [
+     {"game": "MAGIC", "d": "1993", "m": "AÑO", "title": "NACE MAGIC", "sub": "Creado por Richard Garfield", "sub2": "Uno de los primeros TCG", "hue": 20, "short": "Magic: The Gathering", "right": "1993"},
+     {"game": "MAZO", "d": "60", "m": "CARTAS", "title": "SUELE TENER", "sub": "Mazo típico de Magic", "sub2": "Y también de Pokémon", "hue": 110, "short": "Cartas por mazo", "right": "60"},
+     {"game": "POKÉMON", "d": "36", "m": "SOBRES", "title": "POR CAJA", "sub": "Caja en inglés, lo típico", "sub2": "Revisa el número antes de comprar", "hue": 260, "short": "Booster box", "right": "36"},
+     {"game": "MEGA FORCES", "d": "4", "m": "SOBRES", "title": "POR LATA", "sub": "Lata Mega Forces", "sub2": "Más una carta promo foil", "hue": 60, "short": "Lata Mega Forces", "right": "4"},
+     {"game": "JAPÓN", "d": "1996", "m": "AÑO", "title": "POKÉMON", "sub": "Llega el TCG a Japón", "sub2": "Antes que a otros países", "hue": 320, "short": "Pokémon TCG", "right": "1996"}
+    ]
+   }
+  }
+ ]
+}
