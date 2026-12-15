@@ -1,0 +1,61 @@
+{
+ "posts": [
+  {
+   "slot": "2026-12-29_0900",
+   "kind": "atemporal",
+   "pillar": "ACCESORIOS 101",
+   "tag": "DECK BOX",
+   "motif": "stack",
+   "hue": 40,
+   "big": "BOX",
+   "title": "Accesorios 101: el deck box",
+   "sub": "Para llevar tu mazo sin dañarlo",
+   "caption": "🧰 Accesorios 101: el deck box.\n\nEs una caja para guardar y transportar tu mazo ya armado, con las cartas ordenadas y protegidas.\n\n✅ Evita que el mazo se doble o se mezcle con otros\n✅ Muchos traen divisores para separar el main deck del side\n✅ Es más práctico que llevar las cartas sueltas en una bolsa\n\n⚠️ Antes de guardar, revisa que las cartas estén secas y sin polvo: la humedad se queda atrapada dentro.\n\n📏 Para cartas estándar (63 × 88 mm) busca un deck box de ese tamaño y prueba que entren las fundas.\n\n¿Qué usas para llevar tu mazo? 👇\n\n🛒 Deck box y accesorios en OverPowerArmor.cl",
+   "tags": "#Accesorios101 #DeckBox #TCG #Coleccionismo #OverPowerArmor #Chile"
+  },
+  {
+   "slot": "2026-12-29_1400",
+   "kind": "noticia",
+   "pillar": "NOTICIA",
+   "tag": "POKÉMON TCG",
+   "motif": "chart",
+   "hue": 330,
+   "big": "FLOW",
+   "title": "Pokémon TCG: Mega Evolution Flowing Fists",
+   "sub": "Nuevo set en inglés con salida el 6 de febrero de 2027",
+   "caption": "⚡ Pokémon TCG anunció Mega Evolution: Flowing Fists, su próximo set en inglés.\n\n📌 Lo que se sabe:\n• Tiene más de 110 cartas, con 15 ilustraciones especiales\n• Destacan Mega Lucario Z ex, Mega Absol Z ex, Mega Garchomp Z ex y Mega Glimmora ex\n• Llega en Elite Trainer Box, Build & Battle, blísteres de 3 sobres, displays de sobres y hanger packs\n\n📅 Fecha de salida: 6 de febrero de 2027, según la información de EE. UU.\n\n⚠️ Las fechas pueden cambiar y la llegada a Chile depende de la importación y del stock: confírmalo en tu tienda.\n\n🛡️ Para tus cartas: fundas de 63 × 88 mm.\n\n¿Qué carta Mega te gustaría ver? 👇",
+   "tags": "#Pokemon #MegaEvolution #FlowingFists #TCG #Lanzamientos #OverPowerArmor #Chile"
+  },
+  {
+   "slot": "2026-12-29_2130",
+   "kind": "atemporal",
+   "pillar": "¿SABÍAS QUE?",
+   "tag": "TAMAÑO",
+   "motif": "moon",
+   "hue": 160,
+   "big": "63×88",
+   "title": "¿Por qué las cartas miden 63 × 88 mm?",
+   "sub": "Un tamaño estándar para fundas y mazos",
+   "caption": "📐 ¿Sabías que el tamaño 63 × 88 mm es uno de los formatos más usados en juegos de cartas?\n\n📌 Datos:\n• Es el tamaño que siguen muchas fundas y toploaders estándar\n• Permite que las cartas de distintos juegos entren en los mismos protectores\n• Las fundas de tamaño japonés son más pequeñas, de 59 × 86 mm\n\n💡 Antes de comprar fundas, revisa en la caja cuál es el tamaño de tus cartas.\n\n¿Ya tenías fundas de los dos tamaños? 👇",
+   "tags": "#SabiasQue #Fundas #TCG #CartasColeccionables #OverPowerArmor #Chile"
+  }
+ ],
+ "reels": [
+  {
+   "slot": "2026-12-29_1800",
+   "caption": "🎬 5 lanzamientos TCG que vienen, de enero a febrero:\n\n1️⃣ Pokémon TCG Mega Evolution: Flowing Fists – 6 de febrero\n2️⃣ One Piece Card Game EB-06 East Blue – 29 de enero\n3️⃣ Riftbound Legacy – 29 de enero\n4️⃣ Yu-Gi-Oh! Immortal Phoenix – 29 de enero\n5️⃣ Magic Nauctis: The Sunken Realm – 5 de febrero\n\nLas fechas son de EE. UU. y pueden cambiar: confírmalas con tu tienda.\n\n¿Cuál esperas más? Comenta el número 👇\n\n🛡️ Protectores, deck box y carpetas en OverPowerArmor.cl\n\n#Pokemon #OnePiece #Riftbound #YuGiOh #Magic #TCG #CartasColeccionables #Lanzamientos #OverPowerArmor #Chile",
+   "music": {"bpm": 121, "prog": "c", "seed": 259},
+   "spec": {
+    "intro": ["5", "LANZAMIENTOS", "TCG QUE VIENEN", "De enero a febrero"],
+    "outro": ["¿CUÁL", "ESPERAS MÁS?", "Comenta el número", "OverPowerArmor.cl"],
+    "scenes": [
+     {"game": "POKEMON", "title": "FLOWING FISTS", "d": "6", "m": "FEB", "sub": "Mega Evolution en inglés", "sub2": "Más de 110 cartas", "hue": 330, "short": "Pokemon Flowing Fists", "right": "6 FEB"},
+     {"game": "ONE PIECE", "title": "EAST BLUE", "d": "29", "m": "ENE", "sub": "Booster EB-06 en inglés", "sub2": "Fecha de EE. UU.", "hue": 210, "short": "One Piece EB-06 East Blue", "right": "29 ENE"},
+     {"game": "RIFTBOUND", "title": "LEGACY", "d": "29", "m": "ENE", "sub": "Nuevo set de Riftbound", "sub2": "Fecha de EE. UU.", "hue": 200, "short": "Riftbound Legacy", "right": "29 ENE"},
+     {"game": "YU-GI-OH!", "title": "IMMORTAL PHOENIX", "d": "29", "m": "ENE", "sub": "Nuevo set de Yu-Gi-Oh!", "sub2": "Fecha de EE. UU.", "hue": 25, "short": "Yu-Gi-Oh! Immortal Phoenix", "right": "29 ENE"},
+     {"game": "MAGIC", "title": "NAUCTIS", "d": "5", "m": "FEB", "sub": "The Sunken Realm", "sub2": "Set de Magic: The Gathering", "hue": 265, "short": "Magic Nauctis: The Sunken Realm", "right": "5 FEB"}
+    ]
+   }
+  }
+ ]
+}
