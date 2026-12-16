@@ -1,0 +1,61 @@
+{
+ "posts": [
+  {
+   "slot": "2026-12-30_0900",
+   "kind": "atemporal",
+   "pillar": "ACCESORIOS 101",
+   "tag": "CARPETA",
+   "motif": "pages",
+   "hue": 190,
+   "big": "BINDER",
+   "title": "Accesorios 101: la carpeta de cartas",
+   "sub": "Para guardar tu colección a la vista",
+   "caption": "📒 Accesorios 101: la carpeta de cartas.\n\nEs un álbum con hojas de bolsillos transparentes donde guardas tus cartas de pie, para verlas sin sacarlas de su funda.\n\n✅ Ideal para mostrar una colección completa\n✅ Las hojas suelen ser de 9 bolsillos por lado, según el modelo\n✅ Busca hojas con bolsillos laterales para que las cartas no se desplacen\n\n⚠️ Si la carta va sin funda, no la dejes en la carpeta por mucho tiempo: el plástico puede marcar el borde.\n\n📏 Para cartas estándar, revisa que el bolsillo sea de 63 × 88 mm o mayor.\n\n¿Cuántas cartas guardas en tu carpeta? 👇\n\n🛒 Carpetas y hojas en OverPowerArmor.cl",
+   "tags": "#Accesorios101 #Carpeta #TCG #Coleccionismo #OverPowerArmor #Chile"
+  },
+  {
+   "slot": "2026-12-30_1400",
+   "kind": "noticia",
+   "pillar": "NOTICIA",
+   "tag": "MAGIC TCG",
+   "motif": "rays",
+   "hue": 265,
+   "big": "STAR",
+   "title": "Magic: The Gathering tendrá un set de Star Wars",
+   "sub": "Anunciado el 8 de diciembre de 2026",
+   "caption": "⭐ Magic: The Gathering anunció su primer set de Star Wars, en colaboración con Lucasfilm.\n\n📌 Lo que se sabe:\n• Lo anunciaron Lucasfilm y Wizards of the Coast el 8 de diciembre\n• Será para juego de mesa y para MTG Arena\n• Llega en 2027\n\n❓ Aún no se conocen el nombre exacto, la fecha, el precio ni los idiomas.\n\n💡 Hay un rumor sin confirmar sobre una carta de Megatron para Commander: tómalo como rumor.\n\n🛡️ Para tus cartas: fundas de 63 × 88 mm.\n\n¿Eres fan de Star Wars o de Magic? 👇",
+   "tags": "#MagicTheGathering #StarWars #MTG #TCG #Lanzamientos #OverPowerArmor #Chile"
+  },
+  {
+   "slot": "2026-12-30_2130",
+   "kind": "atemporal",
+   "pillar": "¿SABÍAS QUE?",
+   "tag": "FOIL",
+   "motif": "glare",
+   "hue": 20,
+   "big": "FOIL",
+   "title": "¿Qué significa que una carta sea foil?",
+   "sub": "Brillo especial en la superficie",
+   "caption": "✨ ¿Sabías que una carta foil tiene un acabado brillante en toda su superficie o en parte de ella?\n\n📌 Datos:\n• El brillo viene de una capa metálica o de un patrón especial impreso en la carta\n• Las cartas foil suelen ser más sensibles a los rayones y a las huellas\n• Un protector o funda evita que el brillo se marque con el uso\n\n💡 Antes de manipular una carta foil, lávate las manos o usa guantes para no dejar huellas.\n\n¿Tienes alguna foil que cuides especialmente? 👇",
+   "tags": "#SabiasQue #Foil #TCG #CartasColeccionables #OverPowerArmor #Chile"
+  }
+ ],
+ "reels": [
+  {
+   "slot": "2026-12-30_1800",
+   "caption": "🎬 5 datos TCG para tu mesa:\n\n1️⃣ Magic: The Gathering salió en 1993, creado por Richard Garfield\n2️⃣ Pokémon TCG se lanzó en Japón en 1996\n3️⃣ Disney Lorcana salió al mercado en 2023\n4️⃣ Un mazo de Magic o de Pokémon tiene al menos 60 cartas\n5️⃣ Una carta estándar mide 63 × 88 mm\n\n¿Cuál no sabías? Comenta el número 👇\n\n🛡️ Protectores, deck box y carpetas en OverPowerArmor.cl\n\n#Magic #Pokemon #Lorcana #TCG #CartasColeccionables #OverPowerArmor #Chile",
+   "music": {"bpm": 118, "prog": "a", "seed": 311},
+   "spec": {
+    "intro": ["5", "DATOS TCG", "PARA TU MESA", "Lo que quizás no sabías"],
+    "outro": ["¿CUÁL", "NO SABÍAS?", "Comenta el número", "OverPowerArmor.cl"],
+    "scenes": [
+     {"game": "MAGIC", "title": "EL ORIGEN", "d": "1993", "m": "AÑO", "sub": "Creado por Richard Garfield", "sub2": "Magic: The Gathering", "hue": 265, "short": "Magic salió en 1993", "right": "1993"},
+     {"game": "POKEMON", "title": "JAPÓN", "d": "1996", "m": "AÑO", "sub": "Pokémon TCG se lanza", "sub2": "Primero en Japón", "hue": 45, "short": "Pokémon TCG en Japón 1996", "right": "1996"},
+     {"game": "LORCANA", "title": "DISNEY", "d": "2023", "m": "AÑO", "sub": "Disney Lorcana llega", "sub2": "Juego de cartas Disney", "hue": 210, "short": "Lorcana sale al mercado 2023", "right": "2023"},
+     {"game": "MAZO", "title": "60 CARTAS", "d": "60", "m": "MIN", "sub": "Magic y Pokémon", "sub2": "Mínimo por mazo", "hue": 330, "short": "Mazo de al menos 60 cartas", "right": "60 CARTAS"},
+     {"game": "TAMAÑO", "title": "63 × 88 MM", "d": "63", "m": "MM", "sub": "Carta estándar", "sub2": "Alto de 88 mm", "hue": 160, "short": "Carta estándar 63 × 88 mm", "right": "63 × 88"}
+    ]
+   }
+  }
+ ]
+}
