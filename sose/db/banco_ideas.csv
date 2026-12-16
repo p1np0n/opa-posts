@@ -232,8 +232,8 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 223,Un vaso de agua con hojas de albahaca fresca sobre la mesa del living,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
 224,Mirar el cielo de la mañana desde la ventana antes de empezar el día,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
 225,Cambiar el agua de un jarrón de flores cada mañana de verano,Aromas,,,,"por investigar (formato simple, sin dato científico)"
-226,Guardar un par de minutos para estirar el cuello al terminar de leer,Respiración,,,,"por investigar (formato simple, sin dato científico)"
-227,Usar un vaso de vidrio con agua fría para refrescar las manos en la tarde,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
+226,Guardar un par de minutos para estirar el cuello al terminar de leer,Respiración,,,,usado (2026-12-23)
+227,Usar un vaso de vidrio con agua fría para refrescar las manos en la tarde,Hidroterapia,,,,usado (2026-12-23)
 228,Dejar un ventilador apuntando a una taza de agua fría para sentir la brisa,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
 229,Preparar una bebida con pepino y menta para compartir en la tarde,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
 230,Escuchar un audio con sonidos de la naturaleza antes de dormir,Sueño y descanso,,,,"por investigar (formato simple, sin dato científico)"
@@ -244,3 +244,8 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 235,Lavarte la cara con agua fresca al despertar en una mañana de calor,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
 236,Cambiar la ropa de cama por una más liviana en la primera noche de calor,Sueño y descanso,,,,"por investigar (formato simple, sin dato científico)"
 237,Dejar una bandeja con frutas frescas cortadas en la mesa de la terraza,Aromas,,,,"por investigar (formato simple, sin dato científico)"
+238,Preparar una bebida de naranja con hojas de hierbabuena en la mañana,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
+239,Dejar una manta liviana doblada sobre el sillón para la siesta de la tarde,Sueño y descanso,,,,"por investigar (formato simple, sin dato científico)"
+240,Escribir en un papel una cosa buena que pasó durante el día,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
+241,Ponerse crema en las manos después de lavarlas en un día de calor,Piel,,,,"por investigar (formato simple, sin dato científico)"
+242,Un paseo corto por la plaza al atardecer sin prisa,Respiración,,,,"por investigar (formato simple, sin dato científico)"
