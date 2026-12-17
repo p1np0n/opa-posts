@@ -1,0 +1,125 @@
+{
+  "posts": [
+    {
+      "slot": "2026-12-31_0900",
+      "kind": "atemporal",
+      "pillar": "ACCESORIOS 101",
+      "tag": "SEPARADORES",
+      "motif": "ruler",
+      "hue": 75,
+      "big": "DIVID",
+      "title": "Accesorios 101: los separadores",
+      "sub": "Para ordenar tu mazo o tu colección",
+      "caption": "🗂️ Accesorios 101: los separadores.\n\nSon tarjetas de cartón o plástico que sirven para dividir tu mazo o tu colección por secciones.\n\n✅ Sirven para separar cartas por tipo, color o set\n✅ Ayudan a encontrar una carta rápido en un torneo\n✅ Algunos traen pestañas para escribir el nombre de cada sección\n\n📏 Revisa que el separador quepa en tu caja: las cajas para mazo suelen ser pensadas para cartas de 63 × 88 mm.\n\n¿Separas tus cartas por tipo o por color? 👇\n\n🛒 Accesorios en OverPowerArmor.cl",
+      "tags": "#Accesorios101 #Separadores #TCG #Coleccionismo #OverPowerArmor #Chile"
+    },
+    {
+      "slot": "2026-12-31_1400",
+      "kind": "noticia",
+      "pillar": "NOTICIA",
+      "tag": "DISNEY LORCANA",
+      "motif": "horizon",
+      "hue": 300,
+      "big": "SET 15",
+      "title": "Disney Lorcana: Into the Inkdark llega en febrero",
+      "sub": "Set 15, a partir del 12 de febrero de 2027",
+      "caption": "✨ Disney Lorcana anunció su próximo set: Into the Inkdark, el set número 15 del juego.\n\n📌 Lo que se sabe:\n• La fecha general de lanzamiento es el 12 de febrero de 2027\n• Antes, el 5 de febrero, habrá prerelease en tiendas locales\n\n⚠️ Fechas de EE. UU./inglés. Pueden cambiar y la llegada a Chile depende de la importación y del stock: confírmalo en tu tienda.\n\n🛡️ Para tus cartas de Lorcana: fundas de 63 × 88 mm.\n\n¿Qué personaje de Disney te gustaría ver en este set? 👇",
+      "tags": "#Lorcana #DisneyLorcana #TCG #Lanzamientos #OverPowerArmor #Chile"
+    },
+    {
+      "slot": "2026-12-31_2130",
+      "kind": "atemporal",
+      "pillar": "¿SABÍAS QUE?",
+      "tag": "BOOSTER",
+      "motif": "split",
+      "hue": 60,
+      "big": "BOOST",
+      "title": "¿Qué es un booster?",
+      "sub": "El sobre con cartas al azar",
+      "caption": "📦 ¿Sabías que un booster es un sobre sellado con cartas de un mismo set?\n\n📌 Datos:\n• Cada sobre trae una mezcla al azar de cartas comunes, poco comunes y raras\n• Los sobres se venden en cajas llamadas display\n• Hay quien disfruta abrir sobres y quien prefiere comprar cartas sueltas\n\n💡 Antes de abrir un sobre, revisa que esté sellado y sin daños en el empaque.\n\n¿Abres sobres o compras cartas sueltas? 👇",
+      "tags": "#SabiasQue #Booster #TCG #Sobres #OverPowerArmor #Chile"
+    }
+  ],
+  "reels": [
+    {
+      "slot": "2026-12-31_1800",
+      "caption": "🎬 5 lanzamientos TCG que vienen, de enero a febrero:\n\n1️⃣ Yu-Gi-Oh! Immortal Phoenix – 29 de enero\n2️⃣ One Piece Card Game EB-06 East Blue – 29 de enero\n3️⃣ Riftbound Legacy – 29 de enero\n4️⃣ Magic Nauctis: The Sunken Realm – 5 de febrero\n5️⃣ Disney Lorcana Into the Inkdark – 12 de febrero\n\nLas fechas son de EE. UU. y pueden cambiar: confírmalas con tu tienda.\n\n¿Cuál esperas más? Comenta el número 👇\n\n#Lanzamientos #TCG #Yugioh #OnePiece #Riftbound #Magic #Lorcana #OverPowerArmor #Chile",
+      "music": {
+        "bpm": 121,
+        "prog": "d",
+        "seed": 412
+      },
+      "spec": {
+        "intro": [
+          "5",
+          "LANZAMIENTOS",
+          "TCG QUE VIENEN",
+          "De enero a febrero"
+        ],
+        "outro": [
+          "¿CUÁL",
+          "ESPERAS MÁS?",
+          "Comenta el número",
+          "OverPowerArmor.cl"
+        ],
+        "scenes": [
+          {
+            "game": "YU-GI-OH!",
+            "title": "IMMORTAL PHOENIX",
+            "d": "29",
+            "m": "ENE",
+            "sub": "Nuevo set de Yu-Gi-Oh!",
+            "sub2": "Fecha de EE. UU.",
+            "hue": 25,
+            "short": "Yu-Gi-Oh! Immortal Phoenix",
+            "right": "29 ENE"
+          },
+          {
+            "game": "ONE PIECE",
+            "title": "EAST BLUE",
+            "d": "29",
+            "m": "ENE",
+            "sub": "Booster EB-06 en inglés",
+            "sub2": "Fecha de EE. UU.",
+            "hue": 210,
+            "short": "One Piece EB-06 East Blue",
+            "right": "29 ENE"
+          },
+          {
+            "game": "RIFTBOUND",
+            "title": "LEGACY",
+            "d": "29",
+            "m": "ENE",
+            "sub": "Nuevo set de Riftbound",
+            "sub2": "Fecha de EE. UU.",
+            "hue": 200,
+            "short": "Riftbound Legacy",
+            "right": "29 ENE"
+          },
+          {
+            "game": "MAGIC",
+            "title": "NAUCTIS",
+            "d": "5",
+            "m": "FEB",
+            "sub": "The Sunken Realm",
+            "sub2": "Set de Magic: The Gathering",
+            "hue": 265,
+            "short": "Magic Nauctis: The Sunken Realm",
+            "right": "5 FEB"
+          },
+          {
+            "game": "LORCANA",
+            "title": "INKDARK",
+            "d": "12",
+            "m": "FEB",
+            "sub": "Into the Inkdark, set 15",
+            "sub2": "Fecha de EE. UU.",
+            "hue": 330,
+            "short": "Lorcana Into the Inkdark",
+            "right": "12 FEB"
+          }
+        ]
+      }
+    }
+  ]
+}
