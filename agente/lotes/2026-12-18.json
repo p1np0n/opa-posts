@@ -1,0 +1,125 @@
+{
+  "posts": [
+    {
+      "slot": "2027-01-01_0900",
+      "kind": "atemporal",
+      "pillar": "ACCESORIOS 101",
+      "tag": "TAPETE DE JUEGO",
+      "motif": "mat",
+      "hue": 150,
+      "big": "TAPET",
+      "title": "Accesorios 101: el tapete de juego",
+      "sub": "Tu mesa de juego, ordenada",
+      "caption": "🟩 Accesorios 101: el tapete de juego.\n\nEs una superficie de tela o goma donde pones tus cartas durante la partida.\n\n✅ Evita que las cartas se rayen o se ensucien sobre la mesa\n✅ Marca las zonas de juego, como mazo, cementerio o mano\n✅ Es más fácil de limpiar que una mesa de madera o vidrio\n\n📏 Antes de comprarlo, mide el espacio donde vas a jugar: las cartas estándar miden 63 × 88 mm, y el tapete debe dejar sitio para todas tus zonas.\n\n¿Usas tapete o juegas directo sobre la mesa? 👇\n\n🛒 Accesorios en OverPowerArmor.cl",
+      "tags": "#Accesorios101 #Tapete #TCG #Coleccionismo #OverPowerArmor #Chile"
+    },
+    {
+      "slot": "2027-01-01_1400",
+      "kind": "noticia",
+      "pillar": "NOTICIA",
+      "tag": "RIFTBOUND",
+      "motif": "stack",
+      "hue": 200,
+      "big": "SET 6",
+      "title": "Riftbound: Legacy llega el 29 de enero",
+      "sub": "Set 6, con 12 Legends nuevos",
+      "caption": "⚔️ Riftbound prepara su set Legacy, el sexto de la serie, con salida anunciada para el 29 de enero de 2027.\n\n📌 Lo que se sabe:\n• Tiene 239 cartas y 12 Legends nuevos\n• Vienen cuatro mazos campeones: Tryndamere, Ashe, Lux y Garen\n• Los eventos Pre-Rift en tiendas van del 22 al 28 de enero\n• Las previews oficiales vuelven el 4 de enero\n\n⚠️ Fechas de EE. UU./inglés. Pueden cambiar y la llegada a Chile depende de la importación y del stock: confírmalo en tu tienda.\n\n🛡️ Para tus cartas de Riftbound: fundas de 63 × 88 mm.\n\n¿Qué Legend te gustaría ver en este set? 👇",
+      "tags": "#Riftbound #TCG #Lanzamientos #OverPowerArmor #Chile"
+    },
+    {
+      "slot": "2027-01-01_2130",
+      "kind": "atemporal",
+      "pillar": "¿SABÍAS QUE?",
+      "tag": "PESO DE UNA CARTA",
+      "motif": "drops",
+      "hue": 120,
+      "big": "PESO",
+      "title": "¿Cuánto pesa una carta?",
+      "sub": "Alrededor de 2 gramos",
+      "caption": "⚖️ ¿Sabías que una carta de TCG pesa solo unos 2 gramos?\n\n📌 Datos:\n• La mayoría de las cartas estándar pesan alrededor de 2 g\n• Por eso un mazo de 60 cartas pesa unos 120 g\n• Con funda puesta, cada carta pesa un poco más\n\n💡 Si llevas tu colección en una mochila, recuerda que cientos de cartas, con cajas y carpetas, sí suman peso.\n\n¿Cuántas cartas llevas en tu mazo favorito? 👇",
+      "tags": "#SabiasQue #TCG #Coleccionismo #Cartas #OverPowerArmor #Chile"
+    }
+  ],
+  "reels": [
+    {
+      "slot": "2027-01-01_1800",
+      "caption": "🎬 5 lanzamientos TCG que vienen, de enero a octubre:\n\n1️⃣ Riftbound Legacy – 29 de enero\n2️⃣ Magic Nauctis: The Sunken Realm – 5 de febrero\n3️⃣ Disney Lorcana Into the Inkdark – 12 de febrero\n4️⃣ Magic Kamigawa: Titanbreach – 4 de junio\n5️⃣ Magic Zhalfir – 1 de octubre\n\nLas fechas son de EE. UU. y pueden cambiar: confírmalas con tu tienda.\n\n¿Cuál esperas más? Comenta el número 👇\n\n#Lanzamientos #TCG #Riftbound #Magic #Lorcana #OverPowerArmor #Chile",
+      "music": {
+        "bpm": 118,
+        "prog": "b",
+        "seed": 517
+      },
+      "spec": {
+        "intro": [
+          "5",
+          "LANZAMIENTOS",
+          "TCG QUE VIENEN",
+          "De enero a octubre"
+        ],
+        "outro": [
+          "¿CUÁL",
+          "ESPERAS MÁS?",
+          "Comenta el número",
+          "OverPowerArmor.cl"
+        ],
+        "scenes": [
+          {
+            "game": "RIFTBOUND",
+            "title": "LEGACY",
+            "d": "29",
+            "m": "ENE",
+            "sub": "Set 6 de Riftbound",
+            "sub2": "Fecha de EE. UU.",
+            "hue": 200,
+            "short": "Riftbound Legacy",
+            "right": "29 ENE"
+          },
+          {
+            "game": "MAGIC",
+            "title": "NAUCTIS",
+            "d": "5",
+            "m": "FEB",
+            "sub": "The Sunken Realm",
+            "sub2": "Set de Magic: The Gathering",
+            "hue": 265,
+            "short": "Magic Nauctis: The Sunken Realm",
+            "right": "5 FEB"
+          },
+          {
+            "game": "LORCANA",
+            "title": "INKDARK",
+            "d": "12",
+            "m": "FEB",
+            "sub": "Into the Inkdark, set 15",
+            "sub2": "Fecha de EE. UU.",
+            "hue": 330,
+            "short": "Lorcana Into the Inkdark",
+            "right": "12 FEB"
+          },
+          {
+            "game": "MAGIC",
+            "title": "KAMIGAWA",
+            "d": "4",
+            "m": "JUN",
+            "sub": "Titanbreach",
+            "sub2": "Set de Magic: The Gathering",
+            "hue": 25,
+            "short": "Magic Kamigawa: Titanbreach",
+            "right": "4 JUN"
+          },
+          {
+            "game": "MAGIC",
+            "title": "ZHALFIR",
+            "d": "1",
+            "m": "OCT",
+            "sub": "Set de Magic: The Gathering",
+            "sub2": "Fecha de EE. UU.",
+            "hue": 160,
+            "short": "Magic Zhalfir",
+            "right": "1 OCT"
+          }
+        ]
+      }
+    }
+  ]
+}
