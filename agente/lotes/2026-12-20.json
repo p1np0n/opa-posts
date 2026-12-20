@@ -1,0 +1,62 @@
+{
+  "posts": [
+    {
+      "slot": "2027-01-03_0900",
+      "kind": "atemporal",
+      "pillar": "ACCESORIOS 101",
+      "tag": "CAJA",
+      "motif": "stack",
+      "hue": 150,
+      "big": "CAJA",
+      "title": "Accesorios 101: la caja de almacenamiento",
+      "sub": "Para tus cartas sueltas",
+      "caption": "📦 Accesorios 101: la caja de almacenamiento.\n\nEs una caja rígida para guardar cartas sueltas o cartas de un mismo juego, ordenadas y protegidas.\n\n✅ Protege los bordes frente a golpes y aplastamientos\n✅ Permite separar por juego, set o rareza\n✅ Busca una con separadores si tienes muchas cartas\n\n📏 Revisa que la caja tenga espacio para fundas de 63 × 88 mm, si las usas.\n\n¿Guardas tus cartas en caja o en carpeta? 👇\n\n🛒 Accesorios en OverPowerArmor.cl",
+      "tags": "#Accesorios101 #CajaDeCartas #TCG #Coleccionismo #OverPowerArmor #Chile"
+    },
+    {
+      "slot": "2027-01-03_1400",
+      "kind": "noticia",
+      "pillar": "NOTICIA",
+      "tag": "PALWORLD",
+      "motif": "calendar",
+      "hue": 210,
+      "big": "ASCEN",
+      "title": "Palworld TCG: Eternal Ascent sale el 29 de enero",
+      "sub": "Tercer set de booster del juego",
+      "caption": "🐾 El Palworld Official Card Game, de Bushiroad, prepara Eternal Ascent, su tercer set de boosters, con fecha de salida el 29 de enero de 2027.\n\n📌 Lo que se sabe:\n• Incluye unas 100 tipos de carta, más cartas paralelas\n• Ya hay preventa en tiendas participantes\n• La lista completa de cartas todavía no se ha revelado\n\n⚠️ Fecha anunciada por el fabricante. Puede cambiar, y la llegada a Chile depende de la importación: confírmalo en tu tienda.\n\n🛡️ Para tus cartas de Palworld: fundas de 63 × 88 mm.\n\n¿Qué carta te gustaría ver en este set? 👇",
+      "tags": "#Palworld #TCG #Lanzamientos #OverPowerArmor #Chile",
+      "date": "2027-01-03"
+    },
+    {
+      "slot": "2027-01-03_2130",
+      "kind": "atemporal",
+      "pillar": "¿SABÍAS QUE?",
+      "tag": "60 CARTAS",
+      "motif": "pentagon",
+      "hue": 330,
+      "big": "60",
+      "title": "¿Cuántas cartas tiene un mazo de Pokémon?",
+      "sub": "Mazo estándar de 60 cartas",
+      "caption": "🃏 ¿Sabías que un mazo de Pokémon TCG debe tener exactamente 60 cartas?\n\n📌 Datos:\n• Incluye Pokémon, Energías y Entrenadores\n• Solo puedes tener una copia de cada carta, salvo las Energías básicas\n• Magic también exige un mínimo de 60 cartas en formatos construidos\n\n💡 Antes de armar tu mazo, cuenta las cartas dos veces: un error de una carta puede costarte una partida.\n\n¿Cuántas cartas tiene tu mazo favorito? 👇",
+      "tags": "#SabiasQue #Pokemon #TCG #Coleccionismo #OverPowerArmor #Chile"
+    }
+  ],
+  "reels": [
+    {
+      "slot": "2027-01-03_1800",
+      "caption": "🎬 5 lanzamientos TCG que vienen:\n\n1️⃣ Dragon Ball Fusion World: Story Booster 02, 15 de enero\n2️⃣ Digimon: EX-14 Malevolent VII, 22 de enero\n3️⃣ Yu-Gi-Oh!: Immortal Phoenix, 29 de enero\n4️⃣ Riftbound: Legacy, 29 de enero\n5️⃣ One Piece: EB-06 East Blue, 29 de enero\n\n¿Cuál vas a comprar? Comenta el número 👇\n\n🛡️ Fundas, carpetas y cajas en OverPowerArmor.cl\n\n#TCG #Lanzamientos #Enero2027 #Coleccionismo #OverPowerArmor #Chile",
+      "music": {"bpm": 121, "prog": "b", "seed": 411},
+      "spec": {
+        "intro": ["5", "LANZAMIENTOS", "TCG QUE VIENEN", "¿Cuál compras?"],
+        "outro": ["¿CUÁL", "COMPRAS?", "Comenta el número", "OverPowerArmor.cl"],
+        "scenes": [
+          {"game": "DRAGON BALL", "title": "STORY 02", "d": "15", "m": "ENERO", "sub": "Dragon Ball Fusion World", "sub2": "Story Booster 02", "hue": 35, "short": "Story Booster 02 de Dragon Ball", "right": "15 ENE"},
+          {"game": "DIGIMON", "title": "EX-14", "d": "22", "m": "ENERO", "sub": "Malevolent VII", "sub2": "Digimon Card Game", "hue": 200, "short": "EX-14 de Digimon", "right": "22 ENE"},
+          {"game": "YU-GI-OH!", "title": "PHOENIX", "d": "29", "m": "ENERO", "sub": "Immortal Phoenix", "sub2": "Yu-Gi-Oh! TCG", "hue": 12, "short": "Immortal Phoenix de Yu-Gi-Oh!", "right": "29 ENE"},
+          {"game": "RIFTBOUND", "title": "LEGACY", "d": "29", "m": "ENERO", "sub": "Set Legacy", "sub2": "Riftbound", "hue": 265, "short": "Legacy de Riftbound", "right": "29 ENE"},
+          {"game": "ONE PIECE", "title": "EAST BLUE", "d": "29", "m": "ENERO", "sub": "EB-06 East Blue", "sub2": "One Piece Card Game", "hue": 150, "short": "EB-06 de One Piece", "right": "29 ENE"}
+        ]
+      }
+    }
+  ]
+}
