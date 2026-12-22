@@ -1,0 +1,126 @@
+{
+  "posts": [
+    {
+      "slot": "2027-01-05_0900",
+      "kind": "atemporal",
+      "pillar": "ACCESORIOS 101",
+      "tag": "DIVISORES",
+      "motif": "grid9",
+      "hue": 120,
+      "big": "DIVIS",
+      "title": "Accesorios 101: los separadores de mazo",
+      "sub": "Para ordenar tus cartas sin tocarlas",
+      "caption": "🗂️ Accesorios 101: los separadores de mazo.\n\n✅ Sirven para dividir tu colección por set, tipo o color\n✅ Te permiten encontrar una carta en segundos, sin revolver toda la caja\n✅ Son útiles en torneos para separar el mazo principal del side deck\n\n📏 Las fundas estándar miden 63 × 88 mm, así que cuida que el separador no las aplaste.\n\n¿Ordenas tu colección por set o por tipo de carta? 👇\n\n🛒 Accesorios en OverPowerArmor.cl",
+      "tags": "#Accesorios #TCG #Coleccionismo #Organizacion #OverPowerArmor #Chile"
+    },
+    {
+      "slot": "2027-01-05_1400",
+      "kind": "noticia",
+      "pillar": "NOTICIA",
+      "tag": "DIGIMON",
+      "motif": "waves",
+      "hue": 230,
+      "big": "EX-14",
+      "title": "Digimon prepara Malevolent VII, su set EX-14",
+      "sub": "Un set extra con los siete grandes demonios",
+      "caption": "🦖 Digimon Card Game prepara Malevolent VII (EX-14), un set de sobres extra con cartas de los Siete Grandes Demonios.\n\n📌 Lo que se sabe:\n• Es un set de sobres extra, con cajas de 24 sobres en inglés\n• Sale en la misma tanda de salidas de enero de 2027 que Gurren Lagann en Union Arena\n• Sale en inglés el mismo mes que varios sets de Union Arena y Riftbound\n\n📅 Fecha según calendarios de tiendas: 22 de enero de 2027.\n\n⚠️ Fecha de EE. UU./inglés. Puede cambiar y la llegada a Chile depende de la importación: confírmalo en tu tienda.\n\n🛡️ Para tus cartas de Digimon: fundas de 63 × 88 mm.\n\n¿Qué digimon quieres ver en esta expansión? 👇\n\n#DigimonCardGame #Digimon #TCG #Lanzamientos #OverPowerArmor #Chile",
+      "tags": "#DigimonCardGame #Digimon #TCG #Lanzamientos #OverPowerArmor #Chile",
+      "date": "2027-01-05"
+    },
+    {
+      "slot": "2027-01-05_2130",
+      "kind": "atemporal",
+      "pillar": "¿SABÍAS QUE?",
+      "tag": "1996",
+      "motif": "moonrings",
+      "hue": 330,
+      "big": "1996",
+      "title": "¿Sabías que Pokémon TCG nació en 1996?",
+      "sub": "Su primer set salió en Japón",
+      "caption": "🎂 ¿Sabías que el Pokémon Trading Card Game nació en 1996?\n\n📌 Datos:\n• Salió primero en Japón, en octubre de 1996\n• La versión en inglés llegó en enero de 1999, con el set Base\n• En el set Base, de 1999, aparecen Pikachu, Charizard y Blastoise\n\n🧐 Si tienes cartas de esa época, revisa la edición y la condición antes de venderlas o cambiarlas.\n\n¿Cuál es tu primera carta de Pokémon? 👇\n\n#SabiasQue #Pokemon #TCG #Coleccionismo #OverPowerArmor #Chile",
+      "tags": "#SabiasQue #Pokemon #TCG #Coleccionismo #OverPowerArmor #Chile"
+    }
+  ],
+  "reels": [
+    {
+      "slot": "2027-01-05_1800",
+      "caption": "🎬 5 lanzamientos TCG que vienen, de enero a febrero:\n\n1️⃣ Gundam Card Game GD07 Blazing Fist – 29 de enero\n2️⃣ Digimon EX-14 Malevolent VII – 22 de enero\n3️⃣ Pokémon Mega Evolution: Flowing Fists – 6 de febrero\n4️⃣ Union Arena Umamusume: Pretty Derby – 12 de febrero\n5️⃣ Gundam EB02 Cosmic Crisis – 26 de febrero\n\nLas fechas son de EE. UU. y pueden cambiar: confírmalas con tu tienda.\n\n¿Cuál esperas más? Comenta el número 👇\n\n#Lanzamientos #TCG #Gundam #Digimon #Pokemon #UnionArena #OverPowerArmor #Chile",
+      "music": {
+        "bpm": 118,
+        "prog": "a",
+        "seed": 611
+      },
+      "spec": {
+        "intro": [
+          "5",
+          "LANZAMIENTOS",
+          "TCG QUE VIENEN",
+          "De enero a febrero"
+        ],
+        "outro": [
+          "¿CUÁL",
+          "ESPERAS MÁS?",
+          "Comenta el número",
+          "OverPowerArmor.cl"
+        ],
+        "scenes": [
+          {
+            "game": "GUNDAM",
+            "title": "BLAZING FIST",
+            "d": "29",
+            "m": "ENE",
+            "sub": "Booster GD07 en inglés",
+            "sub2": "Fecha de EE. UU.",
+            "hue": 215,
+            "short": "Gundam GD07 Blazing Fist",
+            "right": "29 ENE"
+          },
+          {
+            "game": "DIGIMON",
+            "title": "MALEVOLENT VII",
+            "d": "22",
+            "m": "ENE",
+            "sub": "Set EX-14 de Digimon",
+            "sub2": "Fecha de tiendas",
+            "hue": 200,
+            "short": "Digimon EX-14 Malevolent VII",
+            "right": "22 ENE"
+          },
+          {
+            "game": "POKÉMON",
+            "title": "FLOWING FISTS",
+            "d": "6",
+            "m": "FEB",
+            "sub": "Mega Evolution: Flowing Fists",
+            "sub2": "Pokémon TCG",
+            "hue": 45,
+            "short": "Pokémon Flowing Fists",
+            "right": "6 FEB"
+          },
+          {
+            "game": "UNION ARENA",
+            "title": "UMAMUSUME",
+            "d": "12",
+            "m": "FEB",
+            "sub": "UE27BT en inglés",
+            "sub2": "Union Arena",
+            "hue": 330,
+            "short": "Union Arena Umamusume",
+            "right": "12 FEB"
+          },
+          {
+            "game": "GUNDAM",
+            "title": "COSMIC CRISIS",
+            "d": "26",
+            "m": "FEB",
+            "sub": "Booster EB02 en inglés",
+            "sub2": "Gundam Card Game",
+            "hue": 250,
+            "short": "Gundam EB02 Cosmic Crisis",
+            "right": "26 FEB"
+          }
+        ]
+      }
+    }
+  ]
+}
