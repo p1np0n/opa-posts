@@ -1,0 +1,66 @@
+{
+  "posts": [
+    {
+      "slot": "2027-01-06_0900",
+      "kind": "atemporal",
+      "pillar": "ACCESORIOS 101",
+      "tag": "PORTAMAZOS",
+      "motif": "stack",
+      "hue": 165,
+      "big": "PORTA",
+      "title": "Accesorios 101: el portamazos",
+      "sub": "Para llevar tu mazo sin doblar las cartas",
+      "caption": "🎒 Accesorios 101: el portamazos.\n\n✅ Es una caja pensada para guardar un mazo armado, con sus fundas y su separador\n✅ Evita que las cartas se rocen, se marquen o se doblen dentro de la mochila\n✅ Te permite llevar tu mazo ordenado a un torneo o a una tienda\n\n📏 Revisa que el portamazos tenga espacio para las fundas de 63 × 88 mm, y que quede un poco de aire para que no se compriman.\n\n¿Usas portamazos o llevas tus cartas en carpeta? 👇\n\n🛒 Accesorios en OverPowerArmor.cl",
+      "tags": "#Accesorios #TCG #Coleccionismo #Torneos #OverPowerArmor #Chile"
+    },
+    {
+      "slot": "2027-01-06_1400",
+      "kind": "noticia",
+      "pillar": "NOTICIA",
+      "tag": "PALWORLD",
+      "motif": "horizon",
+      "hue": 220,
+      "big": "ASCEN",
+      "title": "Palworld TCG suma Eternal Ascent como su tercer set",
+      "sub": "Un nuevo booster para el juego de cartas de Palworld",
+      "caption": "🐾 El Palworld Card Game (Bushiroad) suma Eternal Ascent, su tercer set de sobres.\n\n📌 Lo que se sabe:\n• Es el tercer set de sobres del juego, después de los dos primeros\n• Las preventas ya están abiertas en tiendas de EE. UU.\n\n📅 Fecha de lanzamiento según medios especializados: 29 de enero de 2027.\n\n⚠️ Fecha de EE. UU. Puede cambiar y la llegada a Chile depende de la importación y del stock: confírmalo en tu tienda.\n\n🛡️ Para tus cartas de Palworld: fundas de 63 × 88 mm.\n\n¿Ya jugaste Palworld Card Game? 👇\n\n#Palworld #PalworldTCG #TCG #Lanzamientos #OverPowerArmor #Chile",
+      "tags": "#Palworld #PalworldTCG #TCG #Lanzamientos #OverPowerArmor #Chile",
+      "date": "2027-01-06"
+    },
+    {
+      "slot": "2027-01-06_2130",
+      "kind": "atemporal",
+      "pillar": "¿SABÍAS QUE?",
+      "tag": "TINTAS",
+      "motif": "stars",
+      "hue": 300,
+      "big": "TINTA",
+      "title": "¿Sabías que Lorcana usa seis tintas de color?",
+      "sub": "Cada tinta da una identidad distinta a los mazos",
+      "caption": "🎨 ¿Sabías que Disney Lorcana usa seis tintas de color?\n\n📌 Datos:\n• Las tintas son Ámbar, Amatista, Esmeralda, Rubí, Zafiro y Acero\n• Cada tinta tiene sus propias cartas y mecánicas\n• Un mazo puede combinar dos tintas, lo que le da mucha variedad de estrategias\n\n🧐 Si tus cartas se van a guardar mucho tiempo, aléjalas de la luz solar directa para que la tinta no se desvanezca.\n\n¿Cuál es tu tinta favorita? 👇\n\n#SabiasQue #Lorcana #TCG #Coleccionismo #OverPowerArmor #Chile",
+      "tags": "#SabiasQue #Lorcana #TCG #Coleccionismo #OverPowerArmor #Chile"
+    }
+  ],
+  "reels": [
+    {
+      "slot": "2027-01-06_1800",
+      "caption": "🎬 5 datos TCG que quizás no sabías:\n\n1️⃣ Pokémon: cada jugador deja 6 cartas de premio boca abajo al empezar\n2️⃣ Lorcana: usa seis tintas de color\n3️⃣ Magic: su primer set, Alpha, salió en agosto de 1993\n4️⃣ One Piece: el mazo tiene 50 cartas más el Leader\n5️⃣ Las fundas estándar miden 63 × 88 mm\n\n¿Cuál te sorprendió? Comenta el número 👇\n\n🛡️ Protectores, topload",
+      "music": {
+        "bpm": 118,
+        "prog": "a",
+        "seed": 741
+      },
+      "spec": {
+        "intro": ["5", "DATOS TCG", "QUE NO SABÍAS", "¿Cuál te sorprendió?"],
+        "outro": ["¿CUÁL TE", "SORPRENDIÓ?", "Comenta el número", "OverPowerArmor.cl"],
+        "scenes": [
+          {"game": "POKÉMON", "title": "PREMIOS", "d": "6", "m": "CARTAS", "sub": "Cartas de premio", "sub2": "Pokémon TCG", "hue": 45, "short": "6 cartas de premio en Pokémon", "right": "DATO 1"},
+          {"game": "LORCANA", "title": "TINTAS", "d": "6", "m": "COLORES", "sub": "Seis tintas de color", "sub2": "Disney Lorcana", "hue": 275, "short": "Lorcana tiene seis tintas", "right": "DATO 2"},
+          {"game": "MAGIC", "title": "ALPHA", "d": "1993", "m": "AÑO", "sub": "Primer set de Magic", "sub2": "Magic: The Gathering", "hue": 215, "short": "Alpha, el primer set de Magic", "right": "DATO 3"},
+          {"game": "ONE PIECE", "title": "MAZO", "d": "50", "m": "CARTAS", "sub": "50 cartas + 1 Leader", "sub2": "One Piece Card Game", "hue": 150, "short": "Mazo de One Piece", "right": "DATO 4"},
+          {"game": "ESTÁNDAR", "title": "FUNDAS", "d": "63", "m": "MM", "sub": "63 × 88 mm", "sub2": "Medida estándar", "hue": 200, "short": "Fundas de 63 × 88 mm", "right": "DATO 5"}
+        ]
+      }
+    }
+  ]
+}
