@@ -254,7 +254,7 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 245,Un enjuague de cara con agua fresca antes de salir a caminar,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
 246,Doblar una manta liviana a los pies de la cama antes de dormir,Sueño y descanso,,,,"por investigar (formato simple, sin dato científico)"
 247,Tomar una fruta de temporada como colación en la tarde de verano,Hábitos simples,,,,usado (2026-12-25)
-248,Preparar una bebida de agua con pepino y jengibre para la tarde de calor,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
+248,Preparar una bebida de agua con pepino y jengibre para la tarde de calor,Plantas y té,,,,usado (2026-12-29)
 249,Dejar la puerta del balcón abierta una media hora al final de la tarde,Aromas,,,,"por investigar (formato simple, sin dato científico)"
 250,Estirar los brazos hacia el cielo al despertar y respirar hondo,Respiración,,,,usado (2026-12-26)
 251,Ponerse una tela liviana sobre los hombros mientras se lee en la terraza,Hábitos simples,,,,usado (2026-12-27)
@@ -278,4 +278,10 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 269,Dejar la ventana de la cocina abierta mientras se cocina algo simple,Aromas,,,,"por investigar (formato simple, sin dato científico)"
 270,Sentarse un minuto en silencio antes de abrir el celular por la mañana,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
 271,Regar las plantas de la terraza con agua a temperatura ambiente,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
-272,Cambiar la funda de la almohada por una de algodón liviano antes de dormir,Sueño y descanso,,,,"por investigar (formato simple, sin dato científico)"
+272,Cambiar la funda de la almohada por una de algodón liviano antes de dormir,Sueño y descanso,,,,usado (2026-12-29)
+273,Mojar los pies en un balde de agua tibia mientras se lee un rato,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
+274,Poner una planta de hierbas aromáticas cerca de la ventana de la cocina,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
+275,Hacer un café de cebada o achicoria por la tarde en vez de uno fuerte,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
+276,Dejar sobre la mesa un cuenco con cáscaras de limón para perfumar la casa,Aromas,,,,"por investigar (formato simple, sin dato científico)"
+277,Contar cinco respiraciones largas mientras se espera el ascensor,Respiración,,,,"por investigar (formato simple, sin dato científico)"
+278,Pasar un paño húmedo por la mesa de luz antes de acostarse,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
