@@ -252,7 +252,7 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 243,Poner una jarra con agua y hojas de menta fresca en la mesa del desayuno,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
 244,Sentarte en el patio a escuchar a los pájaros por unos minutos,Mente en calma,,,,usado (2026-12-25)
 245,Un enjuague de cara con agua fresca antes de salir a caminar,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
-246,Doblar una manta liviana a los pies de la cama antes de dormir,Sueño y descanso,,,,"por investigar (formato simple, sin dato científico)"
+246,Doblar una manta liviana a los pies de la cama antes de dormir,Sueño y descanso,,,,usado (2026-12-30)
 247,Tomar una fruta de temporada como colación en la tarde de verano,Hábitos simples,,,,usado (2026-12-25)
 248,Preparar una bebida de agua con pepino y jengibre para la tarde de calor,Plantas y té,,,,usado (2026-12-29)
 249,Dejar la puerta del balcón abierta una media hora al final de la tarde,Aromas,,,,"por investigar (formato simple, sin dato científico)"
@@ -270,7 +270,7 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 261,Estirar la espalda sentado en una silla antes de la siesta,Respiración,,,,"por investigar (formato simple, sin dato científico)"
 262,Sumergir las muñecas en agua fresca al terminar una caminata,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
 263,Tomar el café de la mañana sentado junto a una planta,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
-264,Hacer una pausa de tres respiraciones lentas antes de contestar un mensaje,Respiración,,,,"por investigar (formato simple, sin dato científico)"
+264,Hacer una pausa de tres respiraciones lentas antes de contestar un mensaje,Respiración,,,,usado (2026-12-30)
 265,Poner una flor pequeña en el baño para el momento de la ducha,Aromas,,,,"por investigar (formato simple, sin dato científico)"
 266,Caminar tres minutos por el pasillo al levantarse de la silla,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
 267,Escribir en una libreta el nombre de algo que te hizo sonreír hoy,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
@@ -285,3 +285,8 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 276,Dejar sobre la mesa un cuenco con cáscaras de limón para perfumar la casa,Aromas,,,,"por investigar (formato simple, sin dato científico)"
 277,Contar cinco respiraciones largas mientras se espera el ascensor,Respiración,,,,"por investigar (formato simple, sin dato científico)"
 278,Pasar un paño húmedo por la mesa de luz antes de acostarse,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
+279,Sentarse junto a la ventana con una taza de té tibio y mirar la calle un rato,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
+280,Pasar la mano por una hoja de menta fresca y oler los dedos,Aromas,,,,"por investigar (formato simple, sin dato científico)"
+281,Hacer una caminata corta después de comer para despejar la cabeza,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
+282,Poner una cuchara de agua tibia en la nuca al final del día,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
+283,Escribir una lista corta de tres cosas que se pueden hacer mañana,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
