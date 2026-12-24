@@ -1,0 +1,126 @@
+{
+  "posts": [
+    {
+      "slot": "2027-01-07_0900",
+      "kind": "atemporal",
+      "pillar": "ACCESORIOS 101",
+      "tag": "CARPETAS",
+      "motif": "layers",
+      "hue": 25,
+      "big": "CARPE",
+      "title": "Accesorios 101: la carpeta de cartas",
+      "sub": "Para ver tu colección sin sacar las cartas",
+      "caption": "📒 Accesorios 101: la carpeta de cartas (binder).\n\n✅ Sirve para mostrar y revisar tu colección sin tocar cada carta\n✅ Las hojas traen bolsillos de 63 × 88 mm para cartas estándar\n✅ Busca hojas con bolsillos de doble cara si tienes muchas cartas para ver\n\n⚠️ Las cartas valiosas van enfundadas antes de entrar a la carpeta: el roce con las hojas puede marcarlas.\n\n¿Usas carpeta o prefieres caja? 👇\n\n🛒 Accesorios en OverPowerArmor.cl",
+      "tags": "#Accesorios #TCG #Coleccionismo #Carpetas #OverPowerArmor #Chile"
+    },
+    {
+      "slot": "2027-01-07_1400",
+      "kind": "noticia",
+      "pillar": "NOTICIA",
+      "tag": "YU-GI-OH!",
+      "motif": "calendar",
+      "hue": 130,
+      "big": "MAZE",
+      "title": "Yu-Gi-Oh! prepara Maze of Machines para marzo",
+      "sub": "Un nuevo set de sobres según calendarios de tiendas",
+      "caption": "⚙️ Yu-Gi-Oh! TCG tiene en calendario Maze of Machines, un nuevo set de sobres.\n\n📌 Lo que se sabe:\n• Según calendarios de tiendas, su salida sería el 19 de marzo de 2027\n• Es uno de los próximos lanzamientos del juego después de Immortal Phoenix\n\n⚠️ Fecha de EE. UU./inglés según calendarios de tiendas. Puede cambiar y la llegada a Chile depende de la importación y del stock: confírmalo en tu tienda.\n\n🛡️ Para tus cartas de Yu-Gi-Oh!: fundas de 59 × 86 mm.\n\n¿Qué mecánica de máquinas te gustaría ver? 👇\n\n#YuGiOh #TCG #Lanzamientos #OverPowerArmor #Chile",
+      "tags": "#YuGiOh #TCG #Lanzamientos #OverPowerArmor #Chile",
+      "date": "2027-01-07"
+    },
+    {
+      "slot": "2027-01-07_2130",
+      "kind": "atemporal",
+      "pillar": "¿SABÍAS QUE?",
+      "tag": "BASE SET",
+      "motif": "pages",
+      "hue": 255,
+      "big": "BASE",
+      "title": "¿Sabías que el Base Set fue el primer set de Pokémon en inglés?",
+      "sub": "El set que empezó la fiebre de las cartas de Pokémon",
+      "caption": "📘 ¿Sabías que el Base Set fue el primer set de Pokémon TCG en inglés?\n\n📌 Datos:\n• Salió en enero de 1999 en Estados Unidos\n• Fue el primer set de la versión en inglés del juego\n• Hoy sus cartas más conocidas son muy buscadas por coleccionistas\n\n💡 Si tienes cartas antiguas, guárdalas en fundas y en un lugar sin humedad: el envejecimiento de la lámina y los bordes baja su valor.\n\n¿Tienes alguna carta del Base Set? 👇\n\n#SabiasQue #Pokemon #TCG #Coleccionismo #OverPowerArmor #Chile",
+      "tags": "#SabiasQue #Pokemon #TCG #Coleccionismo #OverPowerArmor #Chile"
+    }
+  ],
+  "reels": [
+    {
+      "slot": "2027-01-07_1800",
+      "caption": "🎬 5 lanzamientos TCG que vienen:\n\n1️⃣ Digimon Card Game: Malevolent VII (EX-14), 22 de enero\n2️⃣ Union Arena: Gurren Lagann (UE26BT), 22 de enero\n3️⃣ One Piece: EB-06 East Blue, 29 de enero\n4️⃣ Riftbound: Legacy, 29 de enero\n5️⃣ Disney Lorcana: Into the Inkdark, 12 de febrero\n\n⚠️ Fechas de EE. UU./inglés y europeas. Pueden cambiar.\n\n¿Cuál esperas más? Comenta el número 👇\n\n🛡️ Protectores, topload",
+      "music": {
+        "bpm": 124,
+        "prog": "c",
+        "seed": 1907
+      },
+      "spec": {
+        "intro": [
+          "5",
+          "LANZAMIENTOS",
+          "QUE VIENEN",
+          "¿Cuál esperas?"
+        ],
+        "outro": [
+          "¿CUÁL",
+          "ESPERAS?",
+          "Comenta el número",
+          "OverPowerArmor.cl"
+        ],
+        "scenes": [
+          {
+            "game": "DIGIMON",
+            "title": "EX-14",
+            "d": "22",
+            "m": "ENERO",
+            "sub": "Malevolent VII (EX-14)",
+            "sub2": "Digimon Card Game",
+            "hue": 30,
+            "short": "Digimon EX-14 sale el 22 de enero",
+            "right": "LANZAMIENTO 1"
+          },
+          {
+            "game": "UNION ARENA",
+            "title": "GURREN",
+            "d": "22",
+            "m": "ENERO",
+            "sub": "Gurren Lagann (UE26BT)",
+            "sub2": "Union Arena",
+            "hue": 190,
+            "short": "Union Arena: Gurren Lagann",
+            "right": "LANZAMIENTO 2"
+          },
+          {
+            "game": "ONE PIECE",
+            "title": "EAST BLUE",
+            "d": "29",
+            "m": "ENERO",
+            "sub": "Extra booster EB-06",
+            "sub2": "One Piece Card Game",
+            "hue": 210,
+            "short": "One Piece EB-06 East Blue",
+            "right": "LANZAMIENTO 3"
+          },
+          {
+            "game": "RIFTBOUND",
+            "title": "LEGACY",
+            "d": "29",
+            "m": "ENERO",
+            "sub": "Set Legacy",
+            "sub2": "Riftbound",
+            "hue": 110,
+            "short": "Riftbound: Legacy",
+            "right": "LANZAMIENTO 4"
+          },
+          {
+            "game": "LORCANA",
+            "title": "INKDARK",
+            "d": "12",
+            "m": "FEBRERO",
+            "sub": "Into the Inkdark",
+            "sub2": "Disney Lorcana",
+            "hue": 280,
+            "short": "Lorcana: Into the Inkdark",
+            "right": "LANZAMIENTO 5"
+          }
+        ]
+      }
+    }
+  ]
+}
