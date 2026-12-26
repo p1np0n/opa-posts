@@ -1,0 +1,66 @@
+{
+  "posts": [
+    {
+      "slot": "2027-01-09_0900",
+      "kind": "atemporal",
+      "pillar": "ACCESORIOS 101",
+      "tag": "BARAJADOR",
+      "motif": "checklist",
+      "hue": 60,
+      "big": "BARAJ",
+      "title": "Accesorios 101: el barajador de cartas",
+      "sub": "Mezclar sin desgastar tu mazo",
+      "caption": "🔀 Accesorios 101: el barajador de cartas (card shuffler).\n\n✅ Mezcla el mazo en segundos, sin el roce constante de las manos\n✅ Ayuda a que las cartas se mezclen mejor antes de una partida\n✅ Es práctico en torneos y en mesas con muchos jugadores\n\n⚠️ No todos los barajadores sirven para cualquier tamaño de carta: revisa que sea para cartas estándar (63 × 88 mm) antes de comprarlo.\n\n¿Barajas a mano o usas barajador? 👇\n\n🛒 Accesorios en OverPowerArmor.cl",
+      "tags": "#Accesorios #TCG #Barajador #Coleccionismo #OverPowerArmor #Chile"
+    },
+    {
+      "slot": "2027-01-09_1400",
+      "kind": "noticia",
+      "pillar": "NOTICIA",
+      "tag": "DRAGON BALL",
+      "motif": "split",
+      "hue": 25,
+      "big": "FB02",
+      "title": "Dragon Ball Fusion World: Story Booster 02 sale el 15 de enero",
+      "sub": "El nuevo booster de Dragon Ball Super Card Game",
+      "caption": "🐉 Dragon Ball Super Card Game: Fusion World tiene su nuevo Story Booster 02 (ST02) en camino.\n\n📌 Lo que se sabe:\n• Según el calendario de Bandai, el lanzamiento en inglés es el 15 de enero de 2027\n• En Japón la fecha es el 16 de enero de 2027\n• Trae 85 cartas distintas, con 12 cartas por sobre en la versión inglesa\n\n⚠️ Fechas de EE. UU./inglés y de Japón. Pueden cambiar y la llegada a Chile depende de la importación y del stock: confírmalo en tu tienda.\n\n🛡️ Para tus cartas de Dragon Ball: fundas de 63 × 88 mm.\n\n¿Qué personaje te gustaría ver en este booster? 👇\n\n#DragonBallSuper #FusionWorld #StoryBooster02 #TCG #Lanzamientos #OverPowerArmor #Chile",
+      "tags": "#DragonBallSuper #FusionWorld #StoryBooster02 #TCG #Lanzamientos #OverPowerArmor #Chile",
+      "date": "2027-01-09"
+    },
+    {
+      "slot": "2027-01-09_2130",
+      "kind": "atemporal",
+      "pillar": "¿SABÍAS QUE?",
+      "tag": "BOOSTER BOX",
+      "motif": "glare",
+      "hue": 280,
+      "big": "CAJA",
+      "title": "¿Sabías que cada caja de sobres trae una cantidad fija?",
+      "sub": "Cada juego tiene su propio número de sobres por caja",
+      "caption": "📦 ¿Sabías que cada caja de sobres (booster box) trae una cantidad fija de sobres?\n\n📌 Datos:\n• El número cambia según el juego y el producto\n• Por eso el precio por sobre no siempre es el mismo en distintas cajas\n• Antes de comprar, revisa cuántos sobres trae la caja y cuántas cartas tiene cada sobre\n\n💡 Si guardas cajas cerradas para coleccionar, mantenlas en un lugar seco y lejos del sol para que el cartón no se deforme.\n\n¿Compras cajas cerradas o sobres sueltos? 👇\n\n#SabiasQue #TCG #Coleccionismo #Sobres #OverPowerArmor #Chile",
+      "tags": "#SabiasQue #TCG #Coleccionismo #Sobres #OverPowerArmor #Chile"
+    }
+  ],
+  "reels": [
+    {
+      "slot": "2027-01-09_1800",
+      "caption": "🎬 5 lanzamientos TCG que vienen:\n\n1️⃣ Dragon Ball Fusion World: Story Booster 02, 15 de enero\n2️⃣ Digimon Card Game: Malevolent VII (EX-14), 22 de enero\n3️⃣ Riftbound: Legacy, 29 de enero\n4️⃣ One Piece: EB-06 East Blue, 29 de enero\n5️⃣ Magic: Nauctis The Sunken Realm, 5 de febrero\n\n⚠️ Fechas de EE. UU./inglés y de Japón. Pueden cambiar.\n\n¿Cuál esperas más? Comenta el número 👇\n\n🛡️ Protectores, topload",
+      "music": {
+        "bpm": 124,
+        "prog": "b",
+        "seed": 2209
+      },
+      "spec": {
+        "intro": ["5", "LANZAMIENTOS", "QUE VIENEN", "¿Cuál esperas?"],
+        "outro": ["¿CUÁL", "ESPERAS?", "Comenta el número", "OverPowerArmor.cl"],
+        "scenes": [
+          {"game": "DRAGON BALL", "title": "FB02", "d": "15", "m": "ENERO", "sub": "Story Booster 02 (ST02)", "sub2": "Dragon Ball Super Card Game", "hue": 25, "short": "Dragon Ball Fusion World ST02 sale el 15 de enero", "right": "LANZAMIENTO 1"},
+          {"game": "DIGIMON", "title": "EX-14", "d": "22", "m": "ENERO", "sub": "Malevolent VII (EX-14)", "sub2": "Digimon Card Game", "hue": 30, "short": "Digimon EX-14 sale el 22 de enero", "right": "LANZAMIENTO 2"},
+          {"game": "RIFTBOUND", "title": "LEGACY", "d": "29", "m": "ENERO", "sub": "Set Legacy", "sub2": "Riftbound", "hue": 110, "short": "Riftbound: Legacy", "right": "LANZAMIENTO 3"},
+          {"game": "ONE PIECE", "title": "EAST BLUE", "d": "29", "m": "ENERO", "sub": "Extra booster EB-06", "sub2": "One Piece Card Game", "hue": 210, "short": "One Piece EB-06 East Blue", "right": "LANZAMIENTO 4"},
+          {"game": "MAGIC", "title": "NAUCTIS", "d": "5", "m": "FEBRERO", "sub": "Nauctis: The Sunken Realm", "sub2": "Magic: The Gathering", "hue": 190, "short": "Magic: Nauctis The Sunken Realm", "right": "LANZAMIENTO 5"}
+        ]
+      }
+    }
+  ]
+}
