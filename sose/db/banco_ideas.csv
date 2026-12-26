@@ -266,7 +266,7 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 257,Usar una crema de manos con aroma suave antes de escribir,Aromas,,,,"por investigar (formato simple, sin dato científico)"
 258,Dejar una jarra de agua con rodajas de melón en la heladera para la tarde,Hábitos simples,,,,usado (2026-12-28)
 259,Escuchar una canción suave mientras se riega el jardín al atardecer,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
-260,Preparar una mezcla de hierbas frescas para aromatizar la cocina,Aromas,,,,"por investigar (formato simple, sin dato científico)"
+260,Preparar una mezcla de hierbas frescas para aromatizar la cocina,Aromas,,,,usado (2027-01-01)
 261,Estirar la espalda sentado en una silla antes de la siesta,Respiración,,,,"por investigar (formato simple, sin dato científico)"
 262,Sumergir las muñecas en agua fresca al terminar una caminata,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
 263,Tomar el café de la mañana sentado junto a una planta,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
@@ -294,4 +294,9 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 285,Dejar una vela apagada con aroma a madera en la mesa del living para el fin de semana,Aromas,,,,"por investigar (formato simple, sin dato científico)"
 286,Doblar una toalla pequeña y apoyarla en la nuca mientras se descansa en el sillón,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
 287,Escuchar el sonido de la lluvia o del mar con los ojos cerrados durante un minuto,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
-288,Pasar un peine de madera por el pelo con calma antes de dormir,Piel,,,,"por investigar (formato simple, sin dato científico)"
+288,Pasar un peine de madera por el pelo con calma antes de dormir,Piel,,,,usado (2027-01-01)
+289,Poner una taza de agua tibia en la mesa de noche antes de acostarse,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
+290,Abrir la ventana del baño después de la ducha para que se airee el ambiente,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
+291,Dejar una piedra lisa del jardín en la mano durante unos minutos al respirar,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
+292,Probar una infusión de hojas de frambuesa en una tarde de verano,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
+293,Ponerse una crema de pies liviana y dar un masaje corto antes de salir,Piel,,,,"por investigar (formato simple, sin dato científico)"
