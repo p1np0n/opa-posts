@@ -1,0 +1,66 @@
+{
+  "posts": [
+    {
+      "slot": "2027-01-10_0900",
+      "kind": "atemporal",
+      "pillar": "TIPS",
+      "tag": "HUMEDAD",
+      "motif": "stack",
+      "hue": 300,
+      "big": "HUMED",
+      "title": "Tips: cuida tus cartas de la humedad",
+      "sub": "Un lugar seco evita ondulaciones y manchas",
+      "caption": "💧 Tips: cuida tus cartas de la humedad.\n\n✅ Guárdalas en un lugar seco, lejos de ventanas y del baño\n✅ No dejes el mazo en el auto ni en una mochila mojada\n✅ Usa fundas y carpetas cerradas para que el polvo y la humedad no entren\n\n⚠️ Si una carta se moja, sécala con un paño suave sin frotar y déjala plana entre dos hojas limpias.\n\n¿Dónde guardas tus cartas? 👇\n\n🛒 Fundas y carpetas en OverPowerArmor.cl",
+      "tags": "#Tips #TCG #Coleccionismo #CuidadoDeCartas #OverPowerArmor #Chile"
+    },
+    {
+      "slot": "2027-01-10_1400",
+      "kind": "noticia",
+      "pillar": "NOTICIA",
+      "tag": "POKÉMON DAY",
+      "motif": "horizon",
+      "hue": 52,
+      "big": "PIKA",
+      "title": "Pokémon Day 2027: colección con promo de Pikachu",
+      "sub": "Colección de US$ 15 con una carta promocional estampada",
+      "caption": "⚡ Pokémon anunció su colección del Pokémon Day 2027, con una carta promocional de Pikachu estampada.\n\n📌 Lo que se sabe:\n• La colección tiene un precio de referencia de US$ 15 en Estados Unidos\n• Incluye una carta promo de Pikachu con sello especial\n• Según la información de EE. UU., sale a la venta el 29 de enero de 2027\n• Ya se puede reservar en algunas tiendas\n\n⚠️ Fechas y precios de EE. UU./inglés. Pueden cambiar y la llegada a Chile depende de la importación y del stock: confírmalo en tu tienda.\n\n🛡️ Para tu promo de Pikachu: funda de 63 × 88 mm.\n\n¿Tendrías una colección así en tu vitrina? 👇",
+      "tags": "#Pokemon #PokemonDay #Pikachu #TCG #Lanzamientos #OverPowerArmor #Chile",
+      "date": "2027-01-10"
+    },
+    {
+      "slot": "2027-01-10_2130",
+      "kind": "atemporal",
+      "pillar": "¿SABÍAS QUE?",
+      "tag": "RAREZA",
+      "motif": "moonrings",
+      "hue": 215,
+      "big": "RAREZ",
+      "title": "¿Sabías que la rareza indica qué tan fácil es encontrar una carta?",
+      "sub": "Cada juego usa sus propios símbolos",
+      "caption": "💎 ¿Sabías que la rareza de una carta indica qué tan difícil es encontrarla en un sobre?\n\n📌 Datos:\n• Cada juego tiene sus propios símbolos de rareza, casi siempre en la esquina de la carta\n• Una carta \"común\" aparece muchas veces en un set; una \"rara\" aparece mucho menos\n• La rareza no siempre define el valor: el estado y la demanda también pesan mucho\n\n💡 Revisa la rareza antes de comprar un sobre o una carta suelta, para saber qué esperar.\n\n¿Qué rareza buscas en tus sobres? 👇\n\n#SabiasQue #TCG #Coleccionismo #Rareza #OverPowerArmor #Chile",
+      "tags": "#SabiasQue #TCG #Coleccionismo #Rareza #OverPowerArmor #Chile"
+    }
+  ],
+  "reels": [
+    {
+      "slot": "2027-01-10_1800",
+      "caption": "🎬 5 datos TCG que quizás no sabías:\n\n1️⃣ Magic: el sideboard puede tener hasta 15 cartas\n2️⃣ Yu-Gi-Oh!: un mazo necesita un mínimo de 40 cartas\n3️⃣ Lorcana: un mazo tiene al menos 60 cartas\n4️⃣ Pokémon: el mazo debe tener exactamente 60 cartas\n5️⃣ Una carta de TCG pesa unos 2 gramos\n\n¿Cuál te sorprendió? Comenta el número 👇\n\n🛡️ Protectores, toploaders y carpetas en OverPowerArmor.cl\n\n#TCG #Coleccionismo #Datos #OverPowerArmor #Chile",
+      "music": {
+        "bpm": 118,
+        "prog": "b",
+        "seed": 3117
+      },
+      "spec": {
+        "intro": ["5", "DATOS TCG", "QUE NO SABÍAS", "¿Cuál te sorprendió?"],
+        "outro": ["¿CUÁL TE", "SORPRENDIÓ?", "Comenta el número", "OverPowerArmor.cl"],
+        "scenes": [
+          {"game": "MAGIC", "title": "SIDEBOARD", "d": "15", "m": "CARTAS", "sub": "Cartas de reserva", "sub2": "Magic: The Gathering", "hue": 230, "short": "Sideboard de hasta 15 cartas en Magic", "right": "DATO 1"},
+          {"game": "YU-GI-OH!", "title": "MÍNIMO", "d": "40", "m": "CARTAS", "sub": "Mazo mínimo", "sub2": "Yu-Gi-Oh! TCG", "hue": 350, "short": "Mazo mínimo de 40 cartas en Yu-Gi-Oh!", "right": "DATO 2"},
+          {"game": "DISNEY LORCANA", "title": "MAZO", "d": "60", "m": "CARTAS", "sub": "Mazo de al menos 60 cartas", "sub2": "Disney Lorcana", "hue": 75, "short": "Mazo de al menos 60 cartas en Lorcana", "right": "DATO 3"},
+          {"game": "POKÉMON", "title": "60 EXACTAS", "d": "60", "m": "CARTAS", "sub": "Mazo exacto de 60", "sub2": "Pokémon TCG", "hue": 15, "short": "Mazo de Pokémon: 60 cartas exactas", "right": "DATO 4"},
+          {"game": "ESTÁNDAR", "title": "PESO", "d": "2", "m": "GRAMOS", "sub": "Una carta pesa unos 2 g", "sub2": "Medida de referencia", "hue": 170, "short": "Una carta pesa unos 2 gramos", "right": "DATO 5"}
+        ]
+      }
+    }
+  ]
+}
