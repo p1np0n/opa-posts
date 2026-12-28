@@ -1,0 +1,66 @@
+{
+  "posts": [
+    {
+      "slot": "2027-01-11_0900",
+      "kind": "atemporal",
+      "pillar": "ACCESORIOS 101",
+      "tag": "JAPONESAS",
+      "motif": "pages",
+      "hue": 120,
+      "big": "JAPON",
+      "title": "Accesorios 101: fundas japonesas",
+      "sub": "Miden 59 × 86 mm, más chicas que las estándar",
+      "caption": "🗾 Accesorios 101: las fundas japonesas.\n\n📏 Las cartas japonesas miden 59 × 86 mm: unos 4 mm menos de ancho y 2 mm menos de alto que las estándar (63 × 88 mm).\n\n✅ Si tus cartas son japonesas, usa fundas japonesas: una funda estándar les queda suelta.\n✅ Revisa la medida antes de comprar.\n✅ Una carta que se mueve dentro de la funda se desgasta más rápido.\n\n¿Juegas con cartas japonesas? 👇\n\n🛒 Fundas en OverPowerArmor.cl",
+      "tags": "#Accesorios #Fundas #TCG #Coleccionismo #OverPowerArmor #Chile"
+    },
+    {
+      "slot": "2027-01-11_1400",
+      "kind": "noticia",
+      "pillar": "NOTICIA",
+      "tag": "HELLBREAK",
+      "motif": "calendar",
+      "hue": 350,
+      "big": "HELLB",
+      "title": "Hellbreak TCG llega con Dawn of Terror el 22 de enero",
+      "sub": "Juego de cartas de terror, con monstruos inspirados en películas",
+      "caption": "🕷️ Hellbreak, el TCG de terror de Spin Master, lanzará su primer set: Dawn of Terror.\n\n📌 Lo que se sabe:\n• Su lanzamiento se atrasó y ahora está previsto para enero de 2027\n• Según la información de EE. UU., el set Dawn of Terror sale el 22 de enero de 2027\n• Tiene cartas inspiradas en monstruos de películas de terror\n\n⚠️ Fechas de EE. UU. y en inglés. Pueden cambiar, y la llegada a Chile depende de la importación y del stock: confírmalo en tu tienda.\n\n🛡️ Para tus cartas: fundas de 63 × 88 mm.\n\n¿Te gustan los juegos de terror? 👇",
+      "tags": "#Hellbreak #TCG #Terror #Lanzamientos #OverPowerArmor #Chile",
+      "date": "2027-01-11"
+    },
+    {
+      "slot": "2027-01-11_2130",
+      "kind": "atemporal",
+      "pillar": "¿SABÍAS QUE?",
+      "tag": "MAGIC 1993",
+      "motif": "trophy",
+      "hue": 270,
+      "big": "1993",
+      "title": "¿Sabías que Magic fue el primer juego de cartas coleccionables?",
+      "sub": "Magic: The Gathering salió en 1993",
+      "caption": "🏆 ¿Sabías que Magic: The Gathering, lanzado en 1993, es considerado el primer juego de cartas coleccionables (TCG) del mundo?\n\n📌 Datos:\n• Lo creó el diseñador Richard Garfield y lo publicó Wizards of the Coast\n• Su primera edición se llamó Alpha\n• Desde entonces, muchos juegos han copiado su modelo de sobres y mazos\n\n💡 Hoy, cada juego tiene sus propias reglas, pero la idea de mazo y sobre viene de ahí.\n\n¿Cuál fue tu primer juego de cartas? 👇\n\n#SabiasQue #TCG #Coleccionismo #Magic #OverPowerArmor #Chile",
+      "tags": "#SabiasQue #TCG #Coleccionismo #Magic #OverPowerArmor #Chile"
+    }
+  ],
+  "reels": [
+    {
+      "slot": "2027-01-11_1800",
+      "caption": "🎬 5 lanzamientos TCG que vienen en 2027:\n\n1️⃣ Hellbreak: Dawn of Terror, 22 de enero\n2️⃣ Riftbound: Legacy, 29 de enero\n3️⃣ Yu-Gi-Oh!: Immortal Phoenix, 29 de enero\n4️⃣ Magic: Nauctis: The Sunken Realm, 5 de febrero\n5️⃣ Pokémon: Mega Evolution Flowing Fists, 6 de febrero\n\n📅 Fechas de EE. UU. Pueden cambiar.\n\n¿Cuál esperas más? Comenta el número 👇\n\n🛡️ Fundas y toploaders en OverPowerArmor.cl\n\n#TCG #Lanzamientos #2027 #OverPowerArmor #Chile",
+      "music": {
+        "bpm": 124,
+        "prog": "a",
+        "seed": 4411
+      },
+      "spec": {
+        "intro": ["5 LANZAMIENTOS", "TCG DEL 2027", "QUE VIENEN", "¿Cuál esperas?"],
+        "outro": ["¿CUÁL", "ESPERAS?", "Comenta el número", "OverPowerArmor.cl"],
+        "scenes": [
+          {"game": "HELLBREAK", "title": "DAWN OF TERROR", "d": "22", "m": "ENERO", "sub": "Set de terror, 22 de enero", "sub2": "Hellbreak TCG", "hue": 10, "short": "Hellbreak: Dawn of Terror, 22 de enero", "right": "LANZA 1"},
+          {"game": "RIFTBOUND", "title": "LEGACY", "d": "29", "m": "ENERO", "sub": "Set Legacy, 29 de enero", "sub2": "Riftbound", "hue": 200, "short": "Riftbound: Legacy, 29 de enero", "right": "LANZA 2"},
+          {"game": "YU-GI-OH!", "title": "IMMORTAL PHOENIX", "d": "29", "m": "ENERO", "sub": "Nuevo set, 29 de enero", "sub2": "Yu-Gi-Oh! TCG", "hue": 330, "short": "Yu-Gi-Oh!: Immortal Phoenix, 29 de enero", "right": "LANZA 3"},
+          {"game": "MAGIC", "title": "NAUCTIS", "d": "5", "m": "FEBRERO", "sub": "The Sunken Realm, 5 de febrero", "sub2": "Magic: The Gathering", "hue": 260, "short": "Magic: Nauctis, 5 de febrero", "right": "LANZA 4"},
+          {"game": "POKÉMON", "title": "FLOWING FISTS", "d": "6", "m": "FEBRERO", "sub": "Mega Evolution, 6 de febrero", "sub2": "Pokémon TCG", "hue": 45, "short": "Pokémon: Flowing Fists, 6 de febrero", "right": "LANZA 5"}
+        ]
+      }
+    }
+  ]
+}
