@@ -268,11 +268,11 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 259,Escuchar una canción suave mientras se riega el jardín al atardecer,Mente en calma,,,,usado (2027-01-02)
 260,Preparar una mezcla de hierbas frescas para aromatizar la cocina,Aromas,,,,usado (2027-01-01)
 261,Estirar la espalda sentado en una silla antes de la siesta,Respiración,,,,"por investigar (formato simple, sin dato científico)"
-262,Sumergir las muñecas en agua fresca al terminar una caminata,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
+262,Sumergir las muñecas en agua fresca al terminar una caminata,Hidroterapia,,,,usado (2027-01-03)
 263,Tomar el café de la mañana sentado junto a una planta,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
 264,Hacer una pausa de tres respiraciones lentas antes de contestar un mensaje,Respiración,,,,usado (2026-12-30)
 265,Poner una flor pequeña en el baño para el momento de la ducha,Aromas,,,,"por investigar (formato simple, sin dato científico)"
-266,Caminar tres minutos por el pasillo al levantarse de la silla,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
+266,Caminar tres minutos por el pasillo al levantarse de la silla,Hábitos simples,,,,usado (2027-01-03)
 267,Escribir en una libreta el nombre de algo que te hizo sonreír hoy,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
 268,Poner una toalla tibia sobre los hombros antes de leer,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
 269,Dejar la ventana de la cocina abierta mientras se cocina algo simple,Aromas,,,,"por investigar (formato simple, sin dato científico)"
@@ -305,3 +305,8 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 296,Tomar un vaso de agua con una rodaja de limón antes del desayuno,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
 297,Cerrar los ojos y contar diez respiraciones antes de subir una escalera,Respiración,,,,"por investigar (formato simple, sin dato científico)"
 298,Dejar una hoja de eucalipto fresca en el baño mientras se ducha,Aromas,,,,"por investigar (formato simple, sin dato científico)"
+299,Sentarse junto a una planta de interior y mirar sus hojas durante un minuto,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
+300,Usar una toalla de algodón tibia en la cara después de la ducha,Piel,,,,"por investigar (formato simple, sin dato científico)"
+301,Escuchar el ruido de la cafetera mientras se respira despacio,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
+302,Poner una pizca de canela en el café de la tarde para un aroma cálido,Aromas,,,,"por investigar (formato simple, sin dato científico)"
+303,Estirar los dedos de las manos abriéndolos despacio antes de escribir,Respiración,,,,"por investigar (formato simple, sin dato científico)"
