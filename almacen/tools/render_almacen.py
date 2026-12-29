@@ -27,7 +27,7 @@ def render(it, out):
     img = Image.new("RGB", (W, H), col); d = ImageDraw.Draw(img)
     d.ellipse((-200, -200, 400, 400), fill=Image.new("RGB",(1,1),col).getpixel((0,0)))
     # logo
-    logo = Image.open(os.path.join(A, "assets", "logo_detodo.png")).convert("RGB"); logo.thumbnail((120, 120))
+    logo = Image.open(os.path.join(A, "assets", "logo_tecno_almacen.png")).convert("RGB"); logo.thumbnail((120, 120))
     d.rounded_rectangle((60, 60, 60 + 150, 60 + 150), 20, fill="white"); img.paste(logo, (75, 75))
     # kicker
     kf = f(FB, 30); kw = d.textlength(kick, font=kf)
@@ -54,14 +54,14 @@ def render(it, out):
     for l in CL: d.text((W/2 - d.textlength(l, font=cf)/2, cy), l, font=cf, fill="white"); cy += 50
     # pie
     d.rectangle((0, 1240, W, H), fill="#111")
-    ff = f(FM, 30); t1 = "Almacén DeTodo!!  ·  Bagdad 983, Villa El Abrazo, Maipú"; t2 = "WhatsApp: +56 9 2044 4569"
+    ff = f(FM, 30); t1 = "Tecno almacén  ·  Bagdad 983, Villa El Abrazo, Maipú"; t2 = "WhatsApp: +56 9 2044 4569"
     d.text((W/2 - d.textlength(t1, font=ff)/2, 1262), t1, font=ff, fill="white")
     d.text((W/2 - d.textlength(t2, font=ff)/2, 1305), t2, font=f(FB, 30), fill="#fde68a")
     img.save(out, "JPEG", quality=90, optimize=True)
 def caption(it):
     fecha, slot, cat, titulo, pts, cierre, tag = it
     body = "\n".join("• " + p for p in pts)
-    tags = f"#almacen #detodo #maipu #villaelabrazo #{tag.lower()}"
+    tags = f"#almacen #tecnoalmacen #maipu #villaelabrazo #{tag.lower()}"
     return f"{titulo}\n\n{body}\n\n{cierre}\n\n📍 Bagdad 983, Villa El Abrazo, Maipú\n📲 WhatsApp +56 9 2044 4569\n\n{tags}"
 rows = []
 for it in C:
