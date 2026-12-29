@@ -1,0 +1,126 @@
+{
+  "posts": [
+    {
+      "slot": "2027-01-12_0900",
+      "kind": "atemporal",
+      "pillar": "ACCESORIOS 101",
+      "tag": "ENVÍO",
+      "motif": "stack",
+      "hue": 40,
+      "big": "TUBO",
+      "title": "Accesorios 101: el tubo para enviar cartas",
+      "sub": "Protege cartas sueltas al despacharlas",
+      "caption": "📮 Accesorios 101: el tubo para enviar cartas.\n\n📌 Sirve para mandar una o varias cartas sin que se doblen ni se aplasten en el correo.\n\n✅ Protege primero cada carta con su funda y un toploader o card saver.\n✅ Usa un tubo rígido, de cartón o de plástico, con tapas que cierren bien.\n✅ Rellena los espacios vacíos para que la carta no se mueva dentro.\n\n¿Ya enviaste cartas por correo? Cuéntanos cómo lo hiciste 👇\n\n🛒 Fundas y toploaders en OverPowerArmor.cl",
+      "tags": "#Accesorios #Toploader #TCG #Coleccionismo #OverPowerArmor #Chile"
+    },
+    {
+      "slot": "2027-01-12_1400",
+      "kind": "noticia",
+      "pillar": "NOTICIA",
+      "tag": "GUNDAM",
+      "motif": "horizon",
+      "hue": 200,
+      "big": "GUNDA",
+      "title": "Gundam Card Game prepara su booster Blazing Fist",
+      "sub": "GD07: el equipo 08th MS llega al juego a fines de enero",
+      "caption": "🤖 Gundam Card Game prepara Blazing Fist (GD07), su nuevo booster y el primero de 2027.\n\n📌 Lo que se sabe:\n• El set trae al equipo 08th MS en el juego\n• Sale a fines de enero de 2027 (en Japón el 30 de enero, y en EE. UU. el 29)\n• Las fechas varían según el país, así que confírmalo con tu tienda\n\n🛡️ Para tus cartas: fundas de 63 × 88 mm.\n\n¿Juegas Gundam Card Game? 👇",
+      "tags": "#Gundam #TCG #Lanzamientos #2027 #OverPowerArmor #Chile",
+      "date": "2027-01-12"
+    },
+    {
+      "slot": "2027-01-12_2130",
+      "kind": "atemporal",
+      "pillar": "¿SABÍAS QUE?",
+      "tag": "YU-GI-OH",
+      "motif": "layers",
+      "hue": 320,
+      "big": "MANGA",
+      "title": "¿Sabías que Yu-Gi-Oh! empezó como manga?",
+      "sub": "Antes del juego de cartas, existió la historia",
+      "caption": "🃏 ¿Sabías que Yu-Gi-Oh! empezó como manga antes de ser un juego de cartas?\n\n📌 Datos:\n• La historia la creó Kazuki Takahashi y se publicó como manga en 1996\n• El juego de cartas llegó después, en 1999, en Japón\n• Muchos duelos del manga inspiraron cartas y mecánicas reales\n\n💡 Esa mezcla de historia y juego es una de las razones por las que la franquicia sigue viva.\n\n¿Viste la serie o jugaste el TCG primero? 👇\n\n#SabiasQue #TCG #Coleccionismo #YuGiOh #OverPowerArmor #Chile",
+      "tags": "#SabiasQue #TCG #Coleccionismo #YuGiOh #OverPowerArmor #Chile"
+    }
+  ],
+  "reels": [
+    {
+      "slot": "2027-01-12_1800",
+      "caption": "🎬 5 datos TCG que quizás no sabías:\n\n1️⃣ Magic: The Gathering salió en 1993 y fue el primer juego de cartas coleccionables\n2️⃣ En Pokémon TCG, un mazo no puede tener más de 4 copias de una misma carta (salvo energías básicas)\n3️⃣ Un sobre de Magic suele traer 15 cartas\n4️⃣ Las empresas de grading califican las cartas del 1 al 10\n5️⃣ Yu-Gi-Oh! empezó como manga en 1996\n\n¿Cuál no sabías? Comenta el número 👇\n\n🛡️ Fundas y toploaders en OverPowerArmor.cl\n\n#TCG #Datos #OverPowerArmor #Chile",
+      "music": {
+        "bpm": 120,
+        "prog": "b",
+        "seed": 4412
+      },
+      "spec": {
+        "intro": [
+          "5 DATOS TCG",
+          "QUE QUIZÁS",
+          "NO SABÍAS",
+          "¿Cuál no sabías?"
+        ],
+        "outro": [
+          "¿CUÁL NO",
+          "SABÍAS?",
+          "Comenta el número",
+          "OverPowerArmor.cl"
+        ],
+        "scenes": [
+          {
+            "game": "MAGIC",
+            "title": "EL PRIMER TCG",
+            "d": "1993",
+            "m": "AÑO",
+            "sub": "Magic: The Gathering, el origen",
+            "sub2": "Dio forma a los juegos de cartas",
+            "hue": 260,
+            "short": "Magic salió en 1993",
+            "right": "DATO 1"
+          },
+          {
+            "game": "POKÉMON",
+            "title": "MÁXIMO 4",
+            "d": "4",
+            "m": "COPIAS",
+            "sub": "Por carta en un mazo",
+            "sub2": "Excepto energías básicas",
+            "hue": 45,
+            "short": "Máximo 4 copias por carta",
+            "right": "DATO 2"
+          },
+          {
+            "game": "MAGIC",
+            "title": "SOBRE DE 15",
+            "d": "15",
+            "m": "CARTAS",
+            "sub": "Un sobre de Magic suele traer",
+            "sub2": "Puede variar según el set",
+            "hue": 200,
+            "short": "Sobre de Magic: 15 cartas",
+            "right": "DATO 3"
+          },
+          {
+            "game": "GRADING",
+            "title": "NOTA DEL 1 AL 10",
+            "d": "10",
+            "m": "MÁXIMO",
+            "sub": "Escala de calificación de cartas",
+            "sub2": "Usada por empresas de grading",
+            "hue": 10,
+            "short": "Grading del 1 al 10",
+            "right": "DATO 4"
+          },
+          {
+            "game": "YU-GI-OH!",
+            "title": "EMPEZÓ COMO MANGA",
+            "d": "1996",
+            "m": "MANGA",
+            "sub": "La historia antes del juego",
+            "sub2": "El TCG llegó en 1999",
+            "hue": 330,
+            "short": "Yu-Gi-Oh! empezó como manga",
+            "right": "DATO 5"
+          }
+        ]
+      }
+    }
+  ]
+}
