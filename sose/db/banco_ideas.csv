@@ -269,7 +269,7 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 260,Preparar una mezcla de hierbas frescas para aromatizar la cocina,Aromas,,,,usado (2027-01-01)
 261,Estirar la espalda sentado en una silla antes de la siesta,Respiración,,,,"por investigar (formato simple, sin dato científico)"
 262,Sumergir las muñecas en agua fresca al terminar una caminata,Hidroterapia,,,,usado (2027-01-03)
-263,Tomar el café de la mañana sentado junto a una planta,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
+263,Tomar el café de la mañana sentado junto a una planta,Plantas y té,,,,usado (2027-01-04)
 264,Hacer una pausa de tres respiraciones lentas antes de contestar un mensaje,Respiración,,,,usado (2026-12-30)
 265,Poner una flor pequeña en el baño para el momento de la ducha,Aromas,,,,"por investigar (formato simple, sin dato científico)"
 266,Caminar tres minutos por el pasillo al levantarse de la silla,Hábitos simples,,,,usado (2027-01-03)
@@ -295,7 +295,7 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 286,Doblar una toalla pequeña y apoyarla en la nuca mientras se descansa en el sillón,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
 287,Escuchar el sonido de la lluvia o del mar con los ojos cerrados durante un minuto,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
 288,Pasar un peine de madera por el pelo con calma antes de dormir,Piel,,,,usado (2027-01-01)
-289,Poner una taza de agua tibia en la mesa de noche antes de acostarse,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
+289,Poner una taza de agua tibia en la mesa de noche antes de acostarse,Hábitos simples,,,,usado (2027-01-04)
 290,Abrir la ventana del baño después de la ducha para que se airee el ambiente,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
 291,Dejar una piedra lisa del jardín en la mano durante unos minutos al respirar,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
 292,Probar una infusión de hojas de frambuesa en una tarde de verano,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
@@ -310,3 +310,8 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 301,Escuchar el ruido de la cafetera mientras se respira despacio,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
 302,Poner una pizca de canela en el café de la tarde para un aroma cálido,Aromas,,,,"por investigar (formato simple, sin dato científico)"
 303,Estirar los dedos de las manos abriéndolos despacio antes de escribir,Respiración,,,,"por investigar (formato simple, sin dato científico)"
+304,Dejar una manta doblada en el respaldo de la silla del living para la tarde,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
+305,Pasar la yema de los dedos por una tela suave mientras se espera el café,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
+306,Hacer una infusión de cáscara de naranja seca en una tarde fresca,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
+307,Aplicar un bálsamo labial de cacao antes de salir al aire libre,Piel,,,,"por investigar (formato simple, sin dato científico)"
+308,Respirar profundo frente a una ventana abierta antes de empezar a trabajar,Respiración,,,,"por investigar (formato simple, sin dato científico)"
