@@ -1,0 +1,126 @@
+{
+  "posts": [
+    {
+      "slot": "2027-01-13_0900",
+      "kind": "atemporal",
+      "pillar": "TIPS",
+      "tag": "CUIDADO",
+      "motif": "glare",
+      "hue": 50,
+      "big": "SOL",
+      "title": "Tips: protege tus cartas del sol",
+      "sub": "La luz directa desvanece el arte con el tiempo",
+      "caption": "☀️ Tips: protege tus cartas del sol.\n\n📌 La luz directa puede desteñir el arte y resecar los bordes con el paso del tiempo.\n\n✅ Guárdalas en una caja o carpeta cerrada, lejos de la ventana\n✅ No dejes mazos ni producto sellado al sol, en el auto o junto a un vidrio\n✅ Revísalas de vez en cuando para notar decoloraciones a tiempo\n\n¿Dónde guardas tus cartas? Cuéntanos 👇\n\n🛒 Fundas y cajas en OverPowerArmor.cl",
+      "tags": "#Tips #TCG #Coleccionismo #CuidaTusCartas #OverPowerArmor #Chile"
+    },
+    {
+      "slot": "2027-01-13_1400",
+      "kind": "noticia",
+      "pillar": "NOTICIA",
+      "tag": "MAGIC",
+      "motif": "waves",
+      "hue": 200,
+      "big": "NAUCT",
+      "title": "Magic prepara Nauctis, su primer plano bajo el agua",
+      "sub": "The Sunken Realm llega el 5 de febrero de 2027",
+      "caption": "🌊 Magic: The Gathering prepara Nauctis: The Sunken Realm, su primer plano submarino.\n\n📌 Lo que se sabe:\n• Sale el 5 de febrero de 2027\n• Tiene tiburones, merfolk y monstruos abisales, con tesoros escondidos en las profundidades\n• Las preventas ya están abiertas en varias tiendas\n\n⚠️ Fechas de EE. UU./inglés. Pueden cambiar; confírmalo en tu tienda.\n\n🛡️ Para tus cartas de Magic: fundas de 63 × 88 mm.\n\n¿Qué criatura marina te gustaría ver? 👇",
+      "tags": "#Magic #MTG #TCG #Lanzamientos #2027 #OverPowerArmor #Chile",
+      "date": "2027-01-13"
+    },
+    {
+      "slot": "2027-01-13_2130",
+      "kind": "atemporal",
+      "pillar": "¿SABÍAS QUE?",
+      "tag": "MAGIC",
+      "motif": "pentagon",
+      "hue": 140,
+      "big": "CINCO",
+      "title": "¿Sabías que Magic tiene cinco colores de maná?",
+      "sub": "Cada uno con su forma de jugar",
+      "caption": "🎨 ¿Sabías que Magic: The Gathering tiene cinco colores de maná?\n\n📌 Blanco, azul, negro, rojo y verde. Cada uno tiene su estilo:\n• Blanco: orden y protección\n• Azul: información y control\n• Negro: ambición y sacrificio\n• Rojo: acción y rapidez\n• Verde: crecimiento y fuerza\n\n💡 Como cada color piensa distinto, los mazos pueden ser muy variados.\n\n¿Cuál es tu color favorito? 👇\n\n#SabiasQue #TCG #Coleccionismo #Magic #OverPowerArmor #Chile",
+      "tags": "#SabiasQue #TCG #Coleccionismo #Magic #OverPowerArmor #Chile"
+    }
+  ],
+  "reels": [
+    {
+      "slot": "2027-01-13_1800",
+      "caption": "🎬 5 lanzamientos TCG que vienen en 2027:\n\n1️⃣ Gundam Card Game: Blazing Fist (GD07), a fines de enero\n2️⃣ Riftbound: Legacy, 29 de enero\n3️⃣ Yu-Gi-Oh!: Immortal Phoenix, 29 de enero\n4️⃣ Magic: Nauctis: The Sunken Realm, 5 de febrero\n5️⃣ Disney Lorcana: Into the Inkdark, 12 de febrero\n\n📅 Fechas de EE. UU. o Japón. Pueden cambiar.\n\n¿Cuál esperas más? Comenta el número 👇\n\n🛡️ Fundas y toploaders en OverPowerArmor.cl\n\n#TCG #Lanzamientos #2027 #OverPowerArmor #Chile",
+      "music": {
+        "bpm": 122,
+        "prog": "c",
+        "seed": 5523
+      },
+      "spec": {
+        "intro": [
+          "5 LANZAMIENTOS",
+          "TCG DEL 2027",
+          "QUE VIENEN",
+          "¿Cuál esperas?"
+        ],
+        "outro": [
+          "¿CUÁL",
+          "ESPERAS?",
+          "Comenta el número",
+          "OverPowerArmor.cl"
+        ],
+        "scenes": [
+          {
+            "game": "GUNDAM",
+            "title": "BLAZING FIST",
+            "d": "29",
+            "m": "ENERO",
+            "sub": "GD07, a fines de enero",
+            "sub2": "Gundam Card Game",
+            "hue": 215,
+            "short": "Gundam: Blazing Fist, fines de enero",
+            "right": "LANZA 1"
+          },
+          {
+            "game": "RIFTBOUND",
+            "title": "LEGACY",
+            "d": "29",
+            "m": "ENERO",
+            "sub": "Set Legacy, 29 de enero",
+            "sub2": "Riftbound",
+            "hue": 190,
+            "short": "Riftbound: Legacy, 29 de enero",
+            "right": "LANZA 2"
+          },
+          {
+            "game": "YU-GI-OH!",
+            "title": "IMMORTAL PHOENIX",
+            "d": "29",
+            "m": "ENERO",
+            "sub": "Nuevo set, 29 de enero",
+            "sub2": "Yu-Gi-Oh! TCG",
+            "hue": 330,
+            "short": "Yu-Gi-Oh!: Immortal Phoenix, 29 de enero",
+            "right": "LANZA 3"
+          },
+          {
+            "game": "MAGIC",
+            "title": "NAUCTIS",
+            "d": "5",
+            "m": "FEBRERO",
+            "sub": "The Sunken Realm, 5 de febrero",
+            "sub2": "Magic: The Gathering",
+            "hue": 260,
+            "short": "Magic: Nauctis, 5 de febrero",
+            "right": "LANZA 4"
+          },
+          {
+            "game": "LORCANA",
+            "title": "INTO THE INKDARK",
+            "d": "12",
+            "m": "FEBRERO",
+            "sub": "Set 15 de Lorcana, 12 de febrero",
+            "sub2": "Disney Lorcana",
+            "hue": 290,
+            "short": "Lorcana: Into the Inkdark, 12 de febrero",
+            "right": "LANZA 5"
+          }
+        ]
+      }
+    }
+  ]
+}
