@@ -302,11 +302,11 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 293,Ponerse una crema de pies liviana y dar un masaje corto antes de salir,Piel,,,,"por investigar (formato simple, sin dato científico)"
 294,Pelar un trozo de naranja y dejar la cáscara cerca de la ventana para perfumar la habitación,Aromas,,,,"por investigar (formato simple, sin dato científico)"
 295,Sentarse con los pies descalzos sobre el pasto del patio durante un minuto,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
-296,Tomar un vaso de agua con una rodaja de limón antes del desayuno,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
+296,Tomar un vaso de agua con una rodaja de limón antes del desayuno,Hidroterapia,,,,usado (2027-01-06)
 297,Cerrar los ojos y contar diez respiraciones antes de subir una escalera,Respiración,,,,"por investigar (formato simple, sin dato científico)"
 298,Dejar una hoja de eucalipto fresca en el baño mientras se ducha,Aromas,,,,"por investigar (formato simple, sin dato científico)"
 299,Sentarse junto a una planta de interior y mirar sus hojas durante un minuto,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
-300,Usar una toalla de algodón tibia en la cara después de la ducha,Piel,,,,"por investigar (formato simple, sin dato científico)"
+300,Usar una toalla de algodón tibia en la cara después de la ducha,Piel,,,,usado (2027-01-06)
 301,Escuchar el ruido de la cafetera mientras se respira despacio,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
 302,Poner una pizca de canela en el café de la tarde para un aroma cálido,Aromas,,,,"por investigar (formato simple, sin dato científico)"
 303,Estirar los dedos de las manos abriéndolos despacio antes de escribir,Respiración,,,,"por investigar (formato simple, sin dato científico)"
@@ -320,3 +320,8 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 311,Beber un vaso de agua fresca con hojas de menta antes de la siesta,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
 312,Apoyar la espalda en el respaldo de la silla y dejar caer los hombros,Respiración,,,,"por investigar (formato simple, sin dato científico)"
 313,Doblar una toalla tibia y usarla como almohada al descansar en el sillón,Sueño y descanso,,,,"por investigar (formato simple, sin dato científico)"
+314,Abrir la ventana del living por unos minutos antes de sentarse a leer,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
+315,Colocar una vela de cera de abeja apagada cerca de la cama para el aroma nocturno,Aromas,,,,"por investigar (formato simple, sin dato científico)"
+316,Pasar un masaje suave con aceite de almendras en las manos antes de dormir,Piel,,,,"por investigar (formato simple, sin dato científico)"
+317,Sentarse con una taza de manzanilla mientras se mira un cuadro o una fotografía,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
+318,Tomar un baño de pies con agua fresca después de un día de sol,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
