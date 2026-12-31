@@ -1,0 +1,125 @@
+{
+  "posts": [
+    {
+      "slot": "2027-01-14_0900",
+      "kind": "atemporal",
+      "pillar": "TIPS",
+      "tag": "TIPS",
+      "motif": "stack",
+      "hue": 210,
+      "big": "RAYAS",
+      "title": "Tips: cómo sacar una carta sin rayarla",
+      "sub": "Muchas rayas nacen al sacarla, no al guardarla",
+      "caption": "🃏 Tips: cómo sacar una carta de su funda sin rayarla.\n\n📌 Muchas rayas aparecen al sacar la carta, sobre todo si se frota contra el borde.\n\n✅ Empújala desde la base hacia arriba, sin arrastrarla por el borde\n✅ Usa la yema del dedo, nunca la uña\n✅ Trabaja sobre una superficie limpia, sin migas ni arena\n\n¿Cómo sacas tus cartas? Cuéntanos 👇\n\n🛒 Fundas y toploaders en OverPowerArmor.cl",
+      "tags": "#Tips #TCG #Coleccionismo #CuidaTusCartas #OverPowerArmor #Chile"
+    },
+    {
+      "slot": "2027-01-14_1400",
+      "kind": "noticia",
+      "pillar": "NOTICIA",
+      "tag": "DIGIMON",
+      "motif": "horizon",
+      "hue": 330,
+      "big": "DIGI",
+      "title": "Digimon anuncia World Explorers para mayo de 2027",
+      "sub": "Nuevo set de sobres inspirado en Digimon World",
+      "caption": "🦖 Digimon Card Game anunció World Explorers, su nuevo set de sobres, con salida prevista para el 21 de mayo de 2027.\n\n📌 Lo que se sabe:\n• Está inspirado en el juego de mascotas virtuales Digimon World\n• Tiene 117 cartas distintas, con sobres de 12 cartas y cajas de 24 sobres\n• Incluye reimpresiones premium de cartas competitivas de campeonatos mundiales anteriores\n\n⚠️ Anuncio de noviembre de 2026. La fecha puede cambiar y la llegada a Chile depende de la importación: confírmalo en tu tienda.\n\n🛡️ Antes de comprar fundas para tus Digimon, revisa el tamaño de la carta que vas a proteger.\n\n¿Qué Digimon te gustaría ver en este set? 👇\n\n#Digimon #TCG #Lanzamientos #2027 #OverPowerArmor #Chile",
+      "tags": "#Digimon #TCG #Lanzamientos #2027 #OverPowerArmor #Chile"
+    },
+    {
+      "slot": "2027-01-14_2130",
+      "kind": "atemporal",
+      "pillar": "¿SABÍAS QUE?",
+      "tag": "YUGIOH",
+      "motif": "moonrings",
+      "hue": 90,
+      "big": "24",
+      "title": "¿Sabías que una caja de Yu-Gi-Oh! suele traer 24 sobres?",
+      "sub": "Así viene, por ejemplo, la caja de Immortal Phoenix",
+      "caption": "🎁 ¿Sabías que una caja de sobres de Yu-Gi-Oh! suele traer 24 sobres?\n\n📌 Por ejemplo, la caja de Immortal Phoenix trae 24 sobres. El contenido exacto depende de cada set.\n\n💡 Antes de comprar, revisa cuántos sobres trae la caja y cuántas cartas tiene el set.\n\n¿Compras cajas selladas o sobres sueltos? 👇\n\n#SabiasQue #TCG #Coleccionismo #YuGiOh #OverPowerArmor #Chile",
+      "tags": "#SabiasQue #TCG #Coleccionismo #YuGiOh #OverPowerArmor #Chile"
+    }
+  ],
+  "reels": [
+    {
+      "slot": "2027-01-14_1800",
+      "caption": "🎬 5 datos TCG que quizás no sabías:\n\n1️⃣ En Pokémon TCG, un mazo no puede tener más de 4 copias de una misma carta (salvo energías básicas)\n2️⃣ Las cartas de Yu-Gi-Oh! japonesas miden 59 × 86 mm, más angostas que la estándar\n3️⃣ Un sobre de Magic suele traer 15 cartas\n4️⃣ Las empresas de grading califican las cartas del 1 al 10\n5️⃣ Yu-Gi-Oh! empezó como manga en 1996\n\n¿Cuál no sabías? Comenta el número 👇\n\n🛡️ Fundas y toploaders en OverPowerArmor.cl\n\n#TCG #Datos #OverPowerArmor #Chile",
+      "music": {
+        "bpm": 118,
+        "prog": "b",
+        "seed": 1414
+      },
+      "spec": {
+        "intro": [
+          "5 DATOS",
+          "TCG",
+          "QUE QUIZÁS",
+          "NO SABÍAS"
+        ],
+        "outro": [
+          "¿CUÁL NO",
+          "SABÍAS?",
+          "Comenta el número",
+          "OverPowerArmor.cl"
+        ],
+        "scenes": [
+          {
+            "game": "POKÉMON",
+            "title": "MÁXIMO 4",
+            "d": "4",
+            "m": "COPIAS",
+            "sub": "Por carta en el mazo",
+            "sub2": "Las energías básicas no tienen límite",
+            "hue": 50,
+            "short": "Pokémon: máximo 4 copias",
+            "right": "DATO 1"
+          },
+          {
+            "game": "YU-GI-OH!",
+            "title": "FUNDA JAPONESA",
+            "d": "59",
+            "m": "× 86 MM",
+            "sub": "Medida de la carta japonesa",
+            "sub2": "Más angosta que la estándar",
+            "hue": 350,
+            "short": "Yu-Gi-Oh!: 59 × 86 mm",
+            "right": "DATO 2"
+          },
+          {
+            "game": "MAGIC",
+            "title": "SOBRE DE 15",
+            "d": "15",
+            "m": "CARTAS",
+            "sub": "Por sobre, en la mayoría de los sets",
+            "sub2": "Magic: The Gathering",
+            "hue": 215,
+            "short": "Magic: 15 cartas por sobre",
+            "right": "DATO 3"
+          },
+          {
+            "game": "GRADING",
+            "title": "ESCALA 1 A 10",
+            "d": "10",
+            "m": "PUNTOS",
+            "sub": "Así califican las empresas de grading",
+            "sub2": "Estado de la carta",
+            "hue": 160,
+            "short": "Grading del 1 al 10",
+            "right": "DATO 4"
+          },
+          {
+            "game": "YU-GI-OH!",
+            "title": "EL MANGA",
+            "d": "1996",
+            "m": "ORIGEN",
+            "sub": "Antes del juego de cartas",
+            "sub2": "Empezó como manga",
+            "hue": 280,
+            "short": "Yu-Gi-Oh!: manga en 1996",
+            "right": "DATO 5"
+          }
+        ]
+      }
+    }
+  ]
+}
