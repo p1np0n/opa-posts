@@ -1,0 +1,125 @@
+{
+  "posts": [
+    {
+      "slot": "2027-01-15_0900",
+      "kind": "atemporal",
+      "pillar": "TIPS",
+      "tag": "TIPS",
+      "motif": "sunburst",
+      "hue": 150,
+      "big": "SOL",
+      "title": "Tips: no dejes tus cartas al sol",
+      "sub": "La luz directa decolora el arte con el tiempo",
+      "caption": "☀️ Tips: no dejes tus cartas expuestas al sol.\n\n📌 La luz directa puede decolorar el arte y dañar el cartón con el tiempo.\n\n✅ Guárdalas en un cajón o caja cerrada\n✅ Usa fundas y toploaders para protegerlas del polvo\n✅ Evita el calor y la humedad: el cartón puede alabearse\n\n¿Dónde guardas tus cartas? Cuéntanos 👇\n\n🛒 Fundas y toploaders en OverPowerArmor.cl",
+      "tags": "#Tips #TCG #Coleccionismo #CuidaTusCartas #OverPowerArmor #Chile"
+    },
+    {
+      "slot": "2027-01-15_1400",
+      "kind": "noticia",
+      "pillar": "NOTICIA",
+      "tag": "DRAGONBALL",
+      "motif": "rays",
+      "hue": 250,
+      "big": "ST02",
+      "title": "Sale Story Booster 02 de Dragon Ball Fusion World",
+      "sub": "Hoy 15 de enero de 2027 en EE. UU.",
+      "caption": "🐉 Hoy sale Story Booster 02 de Dragon Ball Super Card Game: Fusion World, con fecha de lanzamiento el 15 de enero de 2027.\n\n📌 Lo que se sabe:\n• Es el segundo Story Booster de la línea\n• Los starter decks FS13 y FS14 salen el 22 de enero\n• La llegada a Chile depende de la importación\n\n⚠️ Fecha confirmada para EE. UU. en fuentes de tiendas. En otros países puede variar.\n\n🛡️ Fundas estándar de 63 × 88 mm para tus cartas de Dragon Ball.\n\n¿Ya tienes tu sobre? Cuéntanos 👇\n\n#DragonBall #TCG #Lanzamientos #OverPowerArmor #Chile",
+      "tags": "#DragonBall #TCG #Lanzamientos #OverPowerArmor #Chile"
+    },
+    {
+      "slot": "2027-01-15_2130",
+      "kind": "atemporal",
+      "pillar": "¿SABÍAS QUE?",
+      "tag": "HOLO",
+      "motif": "glare",
+      "hue": 40,
+      "big": "LUZ",
+      "title": "¿Sabías que una carta holo refleja la luz de forma distinta?",
+      "sub": "Su capa brillante cambia según el ángulo",
+      "caption": "✨ ¿Sabías que una carta holográfica refleja la luz de forma distinta a una carta normal?\n\n📌 Su capa brillante y el patrón de reflejos cambian según el ángulo. Es parte de su diseño, no un defecto.\n\n💡 Si quieres fotografiarla, usa luz suave y cambia el ángulo.\n\n¿Cuál es tu holo favorita? 👇\n\n#SabiasQue #TCG #Coleccionismo #Holo #OverPowerArmor #Chile",
+      "tags": "#SabiasQue #TCG #Coleccionismo #Holo #OverPowerArmor #Chile"
+    }
+  ],
+  "reels": [
+    {
+      "slot": "2027-01-15_1800",
+      "caption": "🎬 5 lanzamientos TCG que vienen en enero y febrero:\n\n1️⃣ Dragon Ball Fusion World, FS13: 22 de enero\n2️⃣ Digimon Card Game, EX-14 Malevolent VII: 22 de enero\n3️⃣ One Piece Card Game, EB-06 East Blue: 29 de enero\n4️⃣ Pokémon TCG, Flowing Fists: 6 de febrero\n5️⃣ Flesh and Blood, Outbreak: 12 de febrero\n\n📅 Fechas de EE. UU. o Japón. Pueden cambiar.\n\n¿Cuál esperas más? Comenta el número 👇\n\n🛡️ Fundas y toploaders en OverPowerArmor.cl\n\n#TCG #Lanzamientos #2027 #OverPowerArmor #Chile",
+      "music": {
+        "bpm": 120,
+        "prog": "a",
+        "seed": 1515
+      },
+      "spec": {
+        "intro": [
+          "PRÓXIMOS",
+          "LANZAMIENTOS",
+          "TCG",
+          "¿Cuál esperas?"
+        ],
+        "outro": [
+          "¿CUÁL",
+          "ESPERAS?",
+          "Comenta el número",
+          "OverPowerArmor.cl"
+        ],
+        "scenes": [
+          {
+            "game": "DRAGON BALL",
+            "title": "FS13",
+            "d": "22",
+            "m": "ENERO",
+            "sub": "Starter deck FS13",
+            "sub2": "Dragon Ball Fusion World",
+            "hue": 200,
+            "short": "Dragon Ball: FS13, 22 de enero",
+            "right": "LANZA 1"
+          },
+          {
+            "game": "DIGIMON",
+            "title": "MALEVOLENT",
+            "d": "22",
+            "m": "ENERO",
+            "sub": "EX-14 Malevolent VII",
+            "sub2": "Digimon Card Game",
+            "hue": 25,
+            "short": "Digimon: EX-14, 22 de enero",
+            "right": "LANZA 2"
+          },
+          {
+            "game": "ONE PIECE",
+            "title": "EAST BLUE",
+            "d": "29",
+            "m": "ENERO",
+            "sub": "Extra Booster EB-06",
+            "sub2": "One Piece Card Game",
+            "hue": 350,
+            "short": "One Piece: EB-06, 29 de enero",
+            "right": "LANZA 3"
+          },
+          {
+            "game": "POKÉMON",
+            "title": "FLOWING FISTS",
+            "d": "6",
+            "m": "FEBRERO",
+            "sub": "Sábado 6 de febrero",
+            "sub2": "Pokémon TCG",
+            "hue": 140,
+            "short": "Pokémon: Flowing Fists, 6 de febrero",
+            "right": "LANZA 4"
+          },
+          {
+            "game": "FLESH AND BLOOD",
+            "title": "OUTBREAK",
+            "d": "12",
+            "m": "FEBRERO",
+            "sub": "Seis nuevos héroes",
+            "sub2": "Flesh and Blood TCG",
+            "hue": 10,
+            "short": "Flesh and Blood: Outbreak, 12 de febrero",
+            "right": "LANZA 5"
+          }
+        ]
+      }
+    }
+  ]
+}
