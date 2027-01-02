@@ -277,7 +277,7 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 268,Poner una toalla tibia sobre los hombros antes de leer,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
 269,Dejar la ventana de la cocina abierta mientras se cocina algo simple,Aromas,,,,"por investigar (formato simple, sin dato científico)"
 270,Sentarse un minuto en silencio antes de abrir el celular por la mañana,Mente en calma,,,,usado (2026-12-31)
-271,Regar las plantas de la terraza con agua a temperatura ambiente,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
+271,Regar las plantas de la terraza con agua a temperatura ambiente,Plantas y té,,,,usado (2027-01-08)
 272,Cambiar la funda de la almohada por una de algodón liviano antes de dormir,Sueño y descanso,,,,usado (2026-12-29)
 273,Mojar los pies en un balde de agua tibia mientras se lee un rato,Hidroterapia,,,,"por investigar (formato simple, sin dato científico)"
 274,Poner una planta de hierbas aromáticas cerca de la ventana de la cocina,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
@@ -318,7 +318,7 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 309,Caminar descalzo sobre una alfombra suave al levantarse de la cama,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
 310,Poner una cuchara de madera limpia sobre la mesa para llevar el aroma de la cocina,Aromas,,,,"por investigar (formato simple, sin dato científico)"
 311,Beber un vaso de agua fresca con hojas de menta antes de la siesta,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
-312,Apoyar la espalda en el respaldo de la silla y dejar caer los hombros,Respiración,,,,"por investigar (formato simple, sin dato científico)"
+312,Apoyar la espalda en el respaldo de la silla y dejar caer los hombros,Respiración,,,,usado (2027-01-08)
 313,Doblar una toalla tibia y usarla como almohada al descansar en el sillón,Sueño y descanso,,,,usado (2027-01-07)
 314,Abrir la ventana del living por unos minutos antes de sentarse a leer,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
 315,Colocar una vela de cera de abeja apagada cerca de la cama para el aroma nocturno,Aromas,,,,"por investigar (formato simple, sin dato científico)"
@@ -330,3 +330,8 @@ id,tema,categoria,dato_verificado,fuente,url_fuente,estado
 321,Pasar un peine por el pelo despacio después de lavarlo,Piel,,,,"por investigar (formato simple, sin dato científico)"
 322,Abrir la ventana del dormitorio al despertar para que entre el aire de la mañana,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
 323,Pelar una mandarina lentamente y oler la cáscara antes de comerla,Aromas,,,,"por investigar (formato simple, sin dato científico)"
+324,Mojar una toallita de algodón con agua fresca y apoyarla en los párpados un minuto,Piel,,,,"por investigar (formato simple, sin dato científico)"
+325,Sentarse en silencio junto a la ventana mientras se escucha el viento de la tarde,Mente en calma,,,,"por investigar (formato simple, sin dato científico)"
+326,Preparar una limonada con hojas de albahaca fresca en una tarde de verano,Plantas y té,,,,"por investigar (formato simple, sin dato científico)"
+327,Dejar abierta la ventana de la cocina unos minutos después de cocinar,Aromas,,,,"por investigar (formato simple, sin dato científico)"
+328,Caminar a paso tranquilo por la vereda al atardecer sin mirar el celular,Hábitos simples,,,,"por investigar (formato simple, sin dato científico)"
